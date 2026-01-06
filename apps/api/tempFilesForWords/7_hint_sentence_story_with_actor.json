@@ -1,0 +1,29 @@
+[
+  {
+    "_id": "69110f9a4c5a50b42029e059",
+    "meaning_fa": "گوشه، مخفیگاه",
+    "keyWords": {
+      "symbol": "نور",
+      "meaning": "light"
+    },
+    "actor": "کشاورز"
+  },
+  {
+    "_id": "69110f9a4c5a50b42029e061",
+    "meaning_fa": "انبوه، جمعیت زیاد",
+    "keyWords": {
+      "symbol": "مار",
+      "meaning": "snake"
+    },
+    "actor": "دندان‌پزشک "
+  },
+  {
+    "_id": "69110f9a4c5a50b42029e065",
+    "meaning_fa": "پاداش",
+    "keyWords": {
+      "symbol": "بُرِس",
+      "meaning": "برس؛ ابزاری برای تمیز کردن یا آرایش (brush)"
+    },
+    "actor": "سرباز"
+  }
+]

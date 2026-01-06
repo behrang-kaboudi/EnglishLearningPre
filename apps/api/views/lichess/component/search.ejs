@@ -1,0 +1,17 @@
+<div class="d-flex align-items-center" id="searchParent">
+  <div
+    data-island="PlayerSearch"
+    data-props='{"placeholder":"Search users..."}'
+    data-placeholder="Search users..."
+    style="width: 100%"
+  ></div>
+</div>
+
+<script>
+  window.addEventListener('click', (e) => {
+    let el = document.getElementById('searchParent');
+    if (!el.contains(e.target)) {
+      display.hide('searchDiv');
+    }
+  });
+</script>

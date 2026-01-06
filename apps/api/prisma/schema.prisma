@@ -1,0 +1,65 @@
+generator client {
+  provider = "prisma-client-js"
+  engineType = "binary"
+  binaryTargets = ["native"]
+}
+
+datasource db {
+  provider = "mongodb"
+  url      = env("DATABASE_URL")
+}
+
+model WordV2 {
+  /// =====================
+  /// Core Identity
+  /// =====================
+  id String @id @default(auto()) @map("_id") @db.ObjectId
+
+  /// =====================
+  /// Base Form
+  /// =====================
+  base_form       String
+  base_form_meta  Json?
+
+  /// =====================
+  /// Phonetic
+  /// =====================
+  phonetic_us      String?
+  phonetic_us_meta Json?
+
+  /// =====================
+  /// Meaning (FA)
+  /// =====================
+  meaning_fa            String
+  meaning_fa_variants   Json?
+  meaning_fa_variants_meta       Json?
+
+  /// =====================
+  /// POS & Concept
+  /// =====================
+  pos                    String?
+
+  concept_explained      String?
+  concept_explained_meta Json?
+
+  concept_explained_fa      String?
+  concept_explained_fa_meta Json?
+
+  /// =====================
+  /// Sentences
+  /// =====================
+  sentence_en      String
+  sentence_en_meta Json?
+
+  sentence_en_meaning_fa      String?
+  sentence_en_meaning_fa_meta Json?
+
+  mixed_sentence      String?
+  mixed_sentence_meta Json?
+
+  /// =====================
+  /// Word Type
+  /// =====================
+  typeOfWordInDb      String @default("temp")
+  typeOfWordInDb_meta Json?
+}

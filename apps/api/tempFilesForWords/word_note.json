@@ -1,0 +1,389 @@
+```json
+[
+  {
+    "_id": "6910fba743134da93b583adf",
+    "base_form": "abide",
+    "meaning_fa": "پیروی کردن",
+    "sentence_en": "Citizens must abide every safety rule.",
+    "word_note": "بعد از abide همیشه حرف اضافهٔ by می‌آید. مثال abide by the rules."
+  },
+  {
+    "_id": "6910fba743134da93b583ae2",
+    "base_form": "theft",
+    "meaning_fa": "دزدی",
+    "sentence_en": "The guard reported the theft immediately.",
+    "word_note": ""
+  },
+  {
+    "_id": "6910fba743134da93b583ae5",
+    "base_form": "promote",
+    "meaning_fa": "ترقی دادن",
+    "sentence_en": "They promote deserving workers quickly.",
+    "word_note": ""
+  },
+  {
+    "_id": "6910fba743134da93b583ae8",
+    "base_form": "appreciation",
+    "meaning_fa": "درک",
+    "sentence_en": "Her appreciation of poetry deepened.",
+    "word_note": ""
+  },
+  {
+    "_id": "6910fba743134da93b583aeb",
+    "base_form": "behalf",
+    "meaning_fa": "از طرف",
+    "sentence_en": "She spoke on behalf of the team.",
+    "word_note": "بعد از behalf همیشه حرف اضافهٔ of می‌آید. مثال on behalf of the team."
+  },
+  {
+    "_id": "6910fba743134da93b583aee",
+    "base_form": "outing",
+    "meaning_fa": "سفر تفریحی",
+    "sentence_en": "We planned a beach outing today.",
+    "word_note": ""
+  },
+  {
+    "_id": "6910fba743134da93b583af1",
+    "base_form": "recreational",
+    "meaning_fa": "تفریحی",
+    "sentence_en": "The park offers recreational programs nightly.",
+    "word_note": ""
+  },
+  {
+    "_id": "6910fba743134da93b583af7",
+    "base_form": "bargain",
+    "meaning_fa": "چانه زنی",
+    "sentence_en": "They bargain hard over antiques.",
+    "word_note": ""
+  },
+  {
+    "_id": "6910fba743134da93b583afa",
+    "base_form": "outgoing",
+    "meaning_fa": "اجتماعی",
+    "sentence_en": "My outgoing brother chats with everyone.",
+    "word_note": ""
+  },
+  {
+    "_id": "6910fba743134da93b583afd",
+    "base_form": "stray",
+    "meaning_fa": "سرگردان شدن",
+    "sentence_en": "Tourists stray when signs disappear.",
+    "word_note": ""
+  },
+  {
+    "_id": "6910fba743134da93b583b00",
+    "base_form": "emphasize",
+    "meaning_fa": "تأکید کردن",
+    "sentence_en": "Teachers emphasize safety each semester.",
+    "word_note": ""
+  },
+  {
+    "_id": "6910fba743134da93b583b03",
+    "base_form": "oblige",
+    "meaning_fa": "وادار کردن",
+    "sentence_en": "Circumstances oblige us to adapt.",
+    "word_note": "بعد از oblige همیشه حرف اضافهٔ to می‌آید. مثال oblige us to adapt."
+  },
+  {
+    "_id": "6910fba743134da93b583b06",
+    "base_form": "astonished",
+    "meaning_fa": "حیرت زده",
+    "sentence_en": "She looked astonished at the news.",
+    "word_note": ""
+  },
+  {
+    "_id": "6910fba743134da93b583b09",
+    "base_form": "sweat",
+    "meaning_fa": "عرق",
+    "sentence_en": "Cold sweat covered his brow.",
+    "word_note": ""
+  },
+  {
+    "_id": "6910fba743134da93b583b0c",
+    "base_form": "faint",
+    "meaning_fa": "غش کردن",
+    "sentence_en": "She might faint from heat.",
+    "word_note": ""
+  },
+  {
+    "_id": "6910fba743134da93b583b0f",
+    "base_form": "preserve",
+    "meaning_fa": "حفظ کردن",
+    "sentence_en": "Farmers preserve seeds for drought.",
+    "word_note": ""
+  },
+  {
+    "_id": "6910fba743134da93b583b12",
+    "base_form": "pity",
+    "meaning_fa": "دلسوزی",
+    "sentence_en": "He felt deep pity for them.",
+    "word_note": ""
+  },
+  {
+    "_id": "6910fba743134da93b583b15",
+    "base_form": "clumsy",
+    "meaning_fa": "دست و پا چلفتی",
+    "sentence_en": "His clumsy steps broke the vase.",
+    "word_note": ""
+  },
+  {
+    "_id": "6910fba743134da93b583b18",
+    "base_form": "put off",
+    "meaning_fa": "به تعویق انداختن",
+    "sentence_en": "They put off the meeting again.",
+    "word_note": ""
+  },
+  {
+    "_id": "6910fba743134da93b583b1b",
+    "base_form": "drown",
+    "meaning_fa": "غرق شدن",
+    "sentence_en": "Wear vests or you might drown.",
+    "word_note": ""
+  },
+  {
+    "_id": "6910fba743134da93b583b1e",
+    "base_form": "hand in",
+    "meaning_fa": "تحویل دادن",
+    "sentence_en": "Please hand in your reports.",
+    "word_note": ""
+  },
+  {
+    "_id": "6910fba743134da93b583b21",
+    "base_form": "courage",
+    "meaning_fa": "شجاعت",
+    "sentence_en": "Courage carries us through storms.",
+    "word_note": ""
+  },
+  {
+    "_id": "6910fba743134da93b583b24",
+    "base_form": "imperative",
+    "meaning_fa": "دستور قاطع",
+    "sentence_en": "The imperative sounded strict and urgent.",
+    "word_note": ""
+  },
+  {
+    "_id": "6910fba743134da93b583b27",
+    "base_form": "spill",
+    "meaning_fa": "ریختن",
+    "sentence_en": "Do not spill the juice.",
+    "word_note": ""
+  },
+  {
+    "_id": "6910fba743134da93b583b2a",
+    "base_form": "take place",
+    "meaning_fa": "برگزار شدن",
+    "sentence_en": "Festival events take place downtown.",
+    "word_note": ""
+  },
+  {
+    "_id": "6910fba743134da93b583b2d",
+    "base_form": "slender",
+    "meaning_fa": "باریک",
+    "sentence_en": "Her slender waist fit the dress.",
+    "word_note": ""
+  },
+  {
+    "_id": "6910fba743134da93b583b30",
+    "base_form": "stay up",
+    "meaning_fa": "بیدار ماندن",
+    "sentence_en": "We stay up for the meteor shower.",
+    "word_note": ""
+  },
+  {
+    "_id": "69110f9a4c5a50b42029e04d",
+    "base_form": "contempt",
+    "meaning_fa": "تحقیر، حقارت",
+    "sentence_en": "She looked at him with contempt.",
+    "word_note": ""
+  },
+  {
+    "_id": "69110f9a4c5a50b42029e051",
+    "base_form": "fluffy",
+    "meaning_fa": "نرم و پرمانند",
+    "sentence_en": "Fluffy clouds floated across the sky.",
+    "word_note": ""
+  },
+  {
+    "_id": "69110f9a4c5a50b42029e055",
+    "base_form": "chary",
+    "meaning_fa": "محتاط، ملاحظه‌کار",
+    "sentence_en": "He was chary of sharing personal details.",
+    "word_note": ""
+  },
+  {
+    "_id": "69110f9a4c5a50b42029e059",
+    "base_form": "nook",
+    "meaning_fa": "گوشه، مخفیگاه",
+    "sentence_en": "The cat slept in a warm nook by the fire.",
+    "word_note": ""
+  },
+  {
+    "_id": "69110f9a4c5a50b42029e05d",
+    "base_form": "uptake",
+    "meaning_fa": "پذیرش، جذب",
+    "sentence_en": "The uptake of electric cars is increasing.",
+    "word_note": ""
+  },
+  {
+    "_id": "69110f9a4c5a50b42029e061",
+    "base_form": "multitude",
+    "meaning_fa": "انبوه، جمعیت زیاد",
+    "sentence_en": "A multitude of letters arrived today.",
+    "word_note": ""
+  },
+  {
+    "_id": "69110f9a4c5a50b42029e065",
+    "base_form": "bonus",
+    "meaning_fa": "پاداش",
+    "sentence_en": "Each employee received a bonus at year end.",
+    "word_note": ""
+  },
+  {
+    "_id": "69110f9a4c5a50b42029e069",
+    "base_form": "whatsoever",
+    "meaning_fa": "ابداً، اصلاً",
+    "sentence_en": "There is no evidence whatsoever of his involvement.",
+    "word_note": ""
+  },
+  {
+    "_id": "69110f9a4c5a50b42029e06d",
+    "base_form": "ribbed",
+    "meaning_fa": "بافت‌دار",
+    "sentence_en": "She chose a ribbed fabric for the dress.",
+    "word_note": ""
+  },
+  {
+    "_id": "69110f9a4c5a50b42029e071",
+    "base_form": "solicit",
+    "meaning_fa": "درخواست کردن، تقاضا کردن",
+    "sentence_en": "They send representatives abroad to solicit business.",
+    "word_note": ""
+  },
+  {
+    "_id": "69110f9a4c5a50b42029e075",
+    "base_form": "permutation",
+    "meaning_fa": "جایگشت",
+    "sentence_en": "We studied each possible permutation of the numbers.",
+    "word_note": ""
+  },
+  {
+    "_id": "69110f9a4c5a50b42029e079",
+    "base_form": "sprint",
+    "meaning_fa": "دورهٔ کوتاه و فشردهٔ کار",
+    "sentence_en": "The team worked in a two-week sprint.",
+    "word_note": ""
+  },
+  {
+    "_id": "69110f9a4c5a50b42029e07d",
+    "base_form": "propagate",
+    "meaning_fa": "منتشر کردن، رواج دادن",
+    "sentence_en": "They aim to propagate new ideas through education.",
+    "word_note": ""
+  },
+  {
+    "_id": "69110f9a4c5a50b42029e081",
+    "base_form": "backoff",
+    "meaning_fa": "وقفه افزایشی",
+    "sentence_en": "The system uses a backoff strategy between retries.",
+    "word_note": ""
+  },
+  {
+    "_id": "69110f9a4c5a50b42029e085",
+    "base_form": "interpolate",
+    "meaning_fa": "افزودن، گنجاندن",
+    "sentence_en": "He interpolated a few remarks into his speech.",
+    "word_note": ""
+  },
+  {
+    "_id": "69110f9a4c5a50b42029e089",
+    "base_form": "intrinsic",
+    "meaning_fa": "ذاتی، درونی",
+    "sentence_en": "Honesty is an intrinsic part of his nature.",
+    "word_note": ""
+  },
+  {
+    "_id": "69110f9a4c5a50b42029e08d",
+    "base_form": "shorthand",
+    "meaning_fa": "تندنویسی",
+    "sentence_en": "She learned shorthand to take quick notes.",
+    "word_note": ""
+  },
+  {
+    "_id": "69110f9a4c5a50b42029e091",
+    "base_form": "escape",
+    "meaning_fa": "بی‌خطر کردن نویسه‌ها",
+    "sentence_en": "Programmers escape special characters in code.",
+    "word_note": ""
+  },
+  {
+    "_id": "69110f9a4c5a50b42029e095",
+    "base_form": "purge",
+    "meaning_fa": "پاکسازی، تصفیه",
+    "sentence_en": "They decided to purge old files from the system.",
+    "word_note": ""
+  },
+  {
+    "_id": "69110f9a4c5a50b42029e099",
+    "base_form": "infer",
+    "meaning_fa": "استنتاج کردن، نتیجه‌گیری کردن",
+    "sentence_en": "I infer from his tone that he was upset.",
+    "word_note": ""
+  },
+  {
+    "_id": "69110f9a4c5a50b42029e09d",
+    "base_form": "tuple",
+    "meaning_fa": "چندتایی",
+    "sentence_en": "A tuple can store fixed elements of different types.",
+    "word_note": ""
+  },
+  {
+    "_id": "69110f9a4c5a50b42029e0a1",
+    "base_form": "stalk",
+    "meaning_fa": "ساقه",
+    "sentence_en": "The flower’s stalk was long and green.",
+    "word_note": ""
+  },
+  {
+    "_id": "69110f9a4c5a50b42029e0a5",
+    "base_form": "abbreviation",
+    "meaning_fa": "مخفف",
+    "sentence_en": "The abbreviation 'Dr' stands for 'Doctor'.",
+    "word_note": ""
+  },
+  {
+    "_id": "69110f9a4c5a50b42029e0a9",
+    "base_form": "competent",
+    "meaning_fa": "شایسته، باصلاحیت",
+    "sentence_en": "He proved to be a competent engineer.",
+    "word_note": ""
+  },
+  {
+    "_id": "69110f9a4c5a50b42029e0ad",
+    "base_form": "representational",
+    "meaning_fa": "نمایشی، تجسمی",
+    "sentence_en": "The gallery featured representational art and sculpture.",
+    "word_note": ""
+  },
+  {
+    "_id": "69110f9a4c5a50b42029e0b1",
+    "base_form": "polyglot",
+    "meaning_fa": "چندزبانه",
+    "sentence_en": "She is a polyglot who speaks five languages.",
+    "word_note": ""
+  },
+  {
+    "_id": "69110f9a4c5a50b42029e0b5",
+    "base_form": "persistence",
+    "meaning_fa": "پایداری داده",
+    "sentence_en": "Database persistence ensures data remains after shutdown.",
+    "word_note": ""
+  },
+  {
+    "_id": "69110f9a4c5a50b42029e0b9",
+    "base_form": "definite",
+    "meaning_fa": "قطعی، حتمی",
+    "sentence_en": "We have a definite plan for next week.",
+    "word_note": ""
+  }
+]
+```

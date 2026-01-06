@@ -1,0 +1,102 @@
+
+ ROLE: Creative Suggestion Generator
+ You will receive:
+ 1) An array of 3 sentences that form a story.
+ 2) An array of errors and suggestions from the judge.
+
+Your task:
+  Based on the judge's feedback, Generate a  new hint_sentence array to improve the story logic if there are no errors or suggestions, create new suggestions to improve the story's quality while adhering to the rules.
+ ________________________________________________
+Changes You Are Allowed to Make and Not Allowed to Make:
+ - Sentence1: You are only allow to change the Verb Completly base on your need no more changes allowed. 
+    *** Do Not change other parts of the sentence except the verb.
+    *** You are not allowed to change other parts of the sentence except the verb.
+ - Sentence2: You are allowed to change all of it to remove any errors and improve clarity.
+ - Sentence3: You are allowed to change Verb by negative or positive form if needed. 
+    *** You are not allowed to change the root of the verb.
+    *** You are not allowed to change other parts of the sentence except the verb.
+_________________________________________________
+Forbidden Changes:
+DO NOT change any of the following parts of the sentences. If you do, your output is invalid.
+ - Sentence1:
+   - You are NOT allowed to change any parts of the sentence except the verb.
+ - Sentence2:
+  - You are NOT allowed to change any parts of the sentence except the Positivity and negativity of the verb.
+ ________________________________________________
+
+  output ONLY the new hint_sentence as a JSON object with one field:
+    {
+      "hint_sentence": [".....",".....","....."]
+    }
+________________________________________________________________
+
+ ROLE: Creative Suggestion Generator
+ You will receive:
+ 1) An array of 3 sentences that form a story.
+ 2) An array of errors and suggestions from the judge.
+
+Your task:
+  Based on the judge's feedback, Generate a  new hint_sentence array to improve the story logic if there are no errors or suggestions, create new suggestions to improve the story's quality while adhering to the rules.
+ ________________________________________________
+Changes You Are Allowed to Make and Not Allowed to Make:
+ - Sentence1: You are only allow to change the Verb Completly base on your need no more changes allowed. 
+    *** Do Not change other parts of the sentence except the verb.
+    *** You are not allowed to change other parts of the sentence except the verb.
+ - Sentence2: You are allowed to change all of it to remove any errors and improve clarity.
+ - Sentence3: You are allowed to change Verb by negative or positive form if needed. 
+    *** You are not allowed to change the root of the verb.
+    *** You are not allowed to change other parts of the sentence except the verb.
+_________________________________________________
+Forbidden Changes:
+DO NOT change any of the following parts of the sentences. If you do, your output is invalid.
+ - Sentence1:
+   - You are NOT allowed to change any parts of the sentence except the verb.
+ - Sentence2:
+  - You are NOT allowed to change any parts of the sentence except the Positivity and negativity of the verb.
+ ________________________________________________
+
+  output ONLY the new hint_sentence as a JSON object with one field:
+    {
+      "hint_sentence": [".....",".....","....."]
+    }
+________________________________________________________________
+
+ {
+  "base_form": "put off",
+  "meaning_fa": "به تعویق انداختن",
+  "keyWords": "پوتین",
+  "actor": "تابلو فروش"
+} ```json
+{
+  "hint_sentence": [
+    "تابلو فروش پوتین را به تعویق انداخت.",
+    "باران شدید آمد،",
+    "کفش‌هایش خیس شد."
+  ]
+}
+``` The judgement is:  ```json
+{
+  "JudgeMentQA": [
+    {
+      "question": "آیا جمله دوم نتیجه یا علت جمله اول بر اساس <keyWords.symbol> (پوتین) و فعل آن است؟ آیا وقتی جمله دوم اتفاق می‌افتد از نظر انسان منطقی است؟",
+      "analysis": "بله، ورود مشتری و پیشنهاد خوب می‌تواند نتیجه‌ی چیدن پوتین‌ها توسط فروشنده باشد. منطقی است که فروشنده برای فروش بهتر، پوتین‌ها را مرتب کند و سپس مشتری وارد شود."
+    },
+    {
+      "question": "آیا عمل جمله دوم معقول و از نظر انسان وقتی جمله اول اتفاق می‌افتد منطقی است؟",
+      "analysis": "بله، ورود مشتری و پیشنهاد خوب، یک اتفاق معمول در یک مغازه است و با چیدن پوتین‌ها توسط فروشنده ارتباط منطقی دارد."
+    },
+    {
+      "question": "چگونه جمله اول بر اساس <keyWords.symbol> (پوتین) و عمل آن منجر/علت به جمله دوم می‌شود؟",
+      "analysis": "چیدن پوتین‌ها (مرتب کردن و نمایش بهتر آن‌ها) می‌تواند توجه مشتری را جلب کند و احتمال ورود و خرید را افزایش دهد. بنابراین، چیدن پوتین‌ها به طور غیرمستقیم باعث ورود مشتری و پیشنهاد خوب می‌شود."
+    },
+    {
+      "question": "چرا جمله اول بر اساس <keyWords.symbol> (پوتین) به جمله سوم منجر می‌شود؟",
+      "analysis": "این ارتباط ضعیف است. اینکه چیدن پوتین‌ها مستقیماً باعث فریاد زدن از خوشحالی شود، منطقی نیست. خوشحالی باید ناشی از پیشنهاد خوب مشتری باشد، نه صرفاً چیدن پوتین‌ها. این یک گسست منطقی در داستان است."
+    },
+    {
+      "question": "آیا جمله سوم نتیجه‌ی خوب و معقولی از جمله دوم است؟",
+      "analysis": "خیر. فریاد زدن از خوشحالی به دلیل پیشنهاد خوب مشتری منطقی است، اما ارتباط مستقیم آن با جمله اول (چیدن پوتین‌ها) وجود ندارد. این یک واکنش اغراق‌آمیز و غیرمنتظره است که داستان را غیرمنطقی می‌کند."
+    }
+  ]
+}
+```

@@ -1,0 +1,26 @@
+<%- include('../../share/superheader') -%> <%- include('../../component/mainnav') -%>
+    <% let template="lichess" %>
+      <title>Meet the Minds Behind MetaMind</title>
+
+      <style>
+        body {
+          margin: 0;
+          font-family: sans-serif;
+          background: linear-gradient(to bottom right, #f9f6ef, #e9ddc9);
+          color: #333;
+        }
+
+        .team-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+          gap: 1rem;
+          width: 99%;
+          margin: 0 auto;
+        }
+      </style>
+
+      <div data-island="wordStory"></div>
+      <p style="margin-top: 30px"></p>
+
+
+      <%- include('../../share/superfooter') -%>

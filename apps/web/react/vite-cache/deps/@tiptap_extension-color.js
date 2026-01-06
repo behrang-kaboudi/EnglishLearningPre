@@ -1,0 +1,14 @@
+import {
+  Color
+} from "./chunk-FPBEUY2S.js";
+import "./chunk-FNF4NOOM.js";
+import "./chunk-IOANAROF.js";
+import "./chunk-G3PMV62Z.js";
+
+// ../../node_modules/@tiptap/extension-color/dist/index.js
+var index_default = Color;
+export {
+  Color,
+  index_default as default
+};
+//# sourceMappingURL=@tiptap_extension-color.js.map

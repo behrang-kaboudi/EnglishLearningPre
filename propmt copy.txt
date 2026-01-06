@@ -1,0 +1,109 @@
+
+
+ 
+ ──────────────────────────────
+ EXAMPLE
+ ──────────────────────────────
+ input:
+    {
+     "base_form": "bald",
+     "meaning_fa": "کچل, بی‌مو",
+     "sentence_en": "He became bald at a young age.",
+     "example_meaning_fa": "او در سن کم کچل شد.",
+   },
+ output:
+    {
+     "mixed_sentence": "He became کچل at a young age."
+   }
+ 
+ ──────────────────
+ input:
+   {
+     "base_form": "neat",
+     "meaning_fa": "مرتب, تمیز",
+     "sentence_en": "Her desk is always neat.",
+     "example_meaning_fa": "میزش همیشه مرتب است.",
+   }
+ output:
+   {
+     "mixed_sentence": "Her desk is always مرتب."
+   }
+ ──────────────────
+ input:
+   {
+     "base_form": "noteworthy",
+     "meaning_fa": "قابل توجه, چشمگیر",
+     "sentence_en": "The results were noteworthy.",
+     "example_meaning_fa": "نتایج قابل توجه بودند.",
+   }
+ output:
+   {
+     "mixed_sentence": "The results were قابل توجه."
+   }
+ ──────────────────
+ input:
+     {
+ 
+     "base_form": "official",
+     "meaning_fa": "مقام رسمی, مأمور رسمی",
+     "sentence_en": "The official approved it.",
+     "example_meaning_fa": "مقام رسمی آن را تأیید کرد.",
+   }
+ output:
+   {
+     "mixed_sentence": "The مقام رسمی approved it."
+   }
+ ──────────────────
+ input:
+     {
+     "base_form": "excel",
+     "meaning_fa": "(در کاری) عملکرد بسیار خوبی داشتن, برتری یافتن",
+     "sentence_en": "She excels in mathematics.",
+     "example_meaning_fa": "او در ریاضیات عملکرد بسیار خوبی دارد.",
+   }
+ output:
+   {
+     "mixed_sentence": "She عملکرد بسیار خوبی دارد in mathematics."
+   }
+ ──────────────────
+ input:
+     {
+     "base_form": "mutual",
+     "meaning_fa": "متقابل, دو جانبه",
+     "sentence_en": "They felt mutual respect.",
+     "example_meaning_fa": "آن‌ها احترام متقابلی احساس کردند.",
+ 
+   }
+ output:
+   {
+     "mixed_sentence": "They felt متقابل respect."
+   }
+ ──────────────────
+ input:
+     {
+     "base_form": "lawsuit",
+     "meaning_fa": "طرح دعوی در دادگاه, دادخواهی",
+     "sentence_en": "They filed a lawsuit Monday.",
+     "example_meaning_fa": "آن‌ها روز دوشنبه طرح دعوی کردند.",
+     "mixed_sentence": "They filed a طرح دعوی Monday."
+   }
+ output:
+   {
+     "mixed_sentence": "They filed a طرح دعوی Monday."
+   }
+ ──────────────────
+  
+ -------------------------------------------
+  Your data:
+ =======>
+
+ /** 
+* Paste one or more documents here
+*/
+{
+  "base_form": "solicit",
+  "meaning_fa": "تقاضا کردن",
+  "sentence_en": "We solicit help from volunteers.",
+  "example_meaning_fa": "ما از داوطلبان تقاضای کمک می‌کنیم",
+
+}

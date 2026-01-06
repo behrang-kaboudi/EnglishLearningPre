@@ -1,0 +1,210 @@
+{
+  "_Button-DnmV91eU.js": {
+    "file": "chunks/Button-DnmV91eU.js",
+    "name": "Button",
+    "imports": [
+      "src/loader.jsx",
+      "_DefaultPropsProvider-DkJsr9Pb.js"
+    ]
+  },
+  "_DefaultPropsProvider-DkJsr9Pb.js": {
+    "file": "chunks/DefaultPropsProvider-DkJsr9Pb.js",
+    "name": "DefaultPropsProvider",
+    "imports": [
+      "src/loader.jsx"
+    ]
+  },
+  "_Grid-BkxIh2Ks.js": {
+    "file": "chunks/Grid-BkxIh2Ks.js",
+    "name": "Grid",
+    "imports": [
+      "_Button-DnmV91eU.js",
+      "src/loader.jsx",
+      "_DefaultPropsProvider-DkJsr9Pb.js"
+    ]
+  },
+  "_MenuItem-BcEOhWuO.js": {
+    "file": "chunks/MenuItem-BcEOhWuO.js",
+    "name": "MenuItem",
+    "imports": [
+      "src/loader.jsx",
+      "_DefaultPropsProvider-DkJsr9Pb.js",
+      "_Button-DnmV91eU.js",
+      "_index-CGOwBNf3.js",
+      "_TextField-s667NEAx.js"
+    ]
+  },
+  "_Paper-jRRJ25hM.js": {
+    "file": "chunks/Paper-jRRJ25hM.js",
+    "name": "Paper",
+    "imports": [
+      "src/loader.jsx",
+      "_DefaultPropsProvider-DkJsr9Pb.js",
+      "_Button-DnmV91eU.js"
+    ]
+  },
+  "_TextField-s667NEAx.js": {
+    "file": "chunks/TextField-s667NEAx.js",
+    "name": "TextField",
+    "imports": [
+      "src/loader.jsx",
+      "_DefaultPropsProvider-DkJsr9Pb.js",
+      "_Button-DnmV91eU.js",
+      "_index-CGOwBNf3.js",
+      "_Paper-jRRJ25hM.js"
+    ]
+  },
+  "_index-CGOwBNf3.js": {
+    "file": "chunks/index-CGOwBNf3.js",
+    "name": "index",
+    "imports": [
+      "src/loader.jsx",
+      "_DefaultPropsProvider-DkJsr9Pb.js"
+    ]
+  },
+  "_prompts-Y1whZNE4.js": {
+    "file": "chunks/prompts-Y1whZNE4.js",
+    "name": "prompts"
+  },
+  "src/islands/MUImainTheme.jsx": {
+    "file": "chunks/MUImainTheme-zLy1To6b.js",
+    "name": "MUImainTheme",
+    "src": "src/islands/MUImainTheme.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/loader.jsx",
+      "_index-CGOwBNf3.js",
+      "_DefaultPropsProvider-DkJsr9Pb.js"
+    ]
+  },
+  "src/islands/Test.jsx": {
+    "file": "chunks/Test-DQFncf8l.js",
+    "name": "Test",
+    "src": "src/islands/Test.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/loader.jsx"
+    ]
+  },
+  "src/islands/pages/keyWords/EditKeys.jsx": {
+    "file": "chunks/EditKeys-C0r5WUN-.js",
+    "name": "EditKeys",
+    "src": "src/islands/pages/keyWords/EditKeys.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/loader.jsx",
+      "_TextField-s667NEAx.js",
+      "_Button-DnmV91eU.js",
+      "_MenuItem-BcEOhWuO.js",
+      "_DefaultPropsProvider-DkJsr9Pb.js",
+      "_Paper-jRRJ25hM.js",
+      "_index-CGOwBNf3.js"
+    ]
+  },
+  "src/islands/pages/word-prompts/PromptManagerMUI.jsx": {
+    "file": "chunks/PromptManagerMUI-BpPott4q.js",
+    "name": "PromptManagerMUI",
+    "src": "src/islands/pages/word-prompts/PromptManagerMUI.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/loader.jsx",
+      "_TextField-s667NEAx.js",
+      "_MenuItem-BcEOhWuO.js",
+      "_DefaultPropsProvider-DkJsr9Pb.js",
+      "_Button-DnmV91eU.js",
+      "_Paper-jRRJ25hM.js",
+      "_Grid-BkxIh2Ks.js",
+      "_index-CGOwBNf3.js"
+    ],
+    "css": [
+      "assets/PromptManagerMUI-C4yvC4u8.css"
+    ]
+  },
+  "src/islands/pages/words/add1.jsx": {
+    "file": "chunks/add1-BXt1hEXl.js",
+    "name": "add1",
+    "src": "src/islands/pages/words/add1.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/loader.jsx",
+      "_prompts-Y1whZNE4.js",
+      "_Button-DnmV91eU.js",
+      "_Grid-BkxIh2Ks.js",
+      "_DefaultPropsProvider-DkJsr9Pb.js"
+    ]
+  },
+  "src/islands/pages/words/addMain.jsx": {
+    "file": "chunks/addMain-DN435XGF.js",
+    "name": "addMain",
+    "src": "src/islands/pages/words/addMain.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/loader.jsx",
+      "_prompts-Y1whZNE4.js",
+      "_Paper-jRRJ25hM.js",
+      "_Button-DnmV91eU.js",
+      "_Grid-BkxIh2Ks.js",
+      "_DefaultPropsProvider-DkJsr9Pb.js"
+    ]
+  },
+  "src/islands/pages/words/addPre.jsx": {
+    "file": "chunks/addPre-w47E7kcz.js",
+    "name": "addPre",
+    "src": "src/islands/pages/words/addPre.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/loader.jsx",
+      "_prompts-Y1whZNE4.js",
+      "_Paper-jRRJ25hM.js",
+      "_Button-DnmV91eU.js",
+      "_Grid-BkxIh2Ks.js",
+      "_DefaultPropsProvider-DkJsr9Pb.js"
+    ]
+  },
+  "src/islands/pages/words/ankiManager.jsx": {
+    "file": "chunks/ankiManager-BYl_w9zt.js",
+    "name": "ankiManager",
+    "src": "src/islands/pages/words/ankiManager.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/loader.jsx",
+      "_prompts-Y1whZNE4.js",
+      "_Button-DnmV91eU.js",
+      "_TextField-s667NEAx.js",
+      "_DefaultPropsProvider-DkJsr9Pb.js",
+      "_index-CGOwBNf3.js",
+      "_Paper-jRRJ25hM.js"
+    ]
+  },
+  "src/islands/pages/words/wordStory.jsx": {
+    "file": "chunks/wordStory-Bz3Hm6MI.js",
+    "name": "wordStory",
+    "src": "src/islands/pages/words/wordStory.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/loader.jsx",
+      "_prompts-Y1whZNE4.js",
+      "_Paper-jRRJ25hM.js",
+      "_Button-DnmV91eU.js",
+      "_Grid-BkxIh2Ks.js",
+      "_DefaultPropsProvider-DkJsr9Pb.js"
+    ]
+  },
+  "src/loader.jsx": {
+    "file": "loader.js",
+    "name": "loader",
+    "src": "src/loader.jsx",
+    "isEntry": true,
+    "dynamicImports": [
+      "src/islands/Test.jsx",
+      "src/islands/MUImainTheme.jsx",
+      "src/islands/pages/words/addMain.jsx",
+      "src/islands/pages/words/wordStory.jsx",
+      "src/islands/pages/word-prompts/PromptManagerMUI.jsx",
+      "src/islands/pages/words/ankiManager.jsx",
+      "src/islands/pages/words/add1.jsx",
+      "src/islands/pages/words/addPre.jsx",
+      "src/islands/pages/keyWords/EditKeys.jsx"
+    ]
+  }
+}

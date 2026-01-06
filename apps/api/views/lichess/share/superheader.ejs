@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<% if (isDevEnv) { %>
+  <% const VITE_URL  = 'http://localhost:5173'; %>
+  <% const VITE_BASE = '/assets/'; %>
+
+  <!-- React Refresh preamble -->
+  <script type="module">
+    import RefreshRuntime from '<%= VITE_URL + VITE_BASE %>@react-refresh';
+    RefreshRuntime.injectIntoGlobalHook(window);
+    window.$RefreshReg$ = () => {};
+    window.$RefreshSig$ = () => (type) => type;
+    window.__vite_plugin_react_preamble_installed__ = true;
+  </script>
+
+  <!-- Vite HMR client -->
+  <script type="module" src="<%= VITE_URL + VITE_BASE %>@vite/client"></script>
+
+  <!-- Loader (dev) -->
+  <script type="module" src="<%= VITE_URL + VITE_BASE %>src/loader.jsx"></script>
+<% } else { %>
+  <!-- Loader (prod) -->
+  <script type="module" src="/assets/loader.js"></script>
+<% } %>
+
+
+
+<% let template="lichess" %>
+
+
+    <head>
+      <meta charset="utf-8" />
+      <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+      <title>MetaMind</title>
+      <!-- <link rel="icon" type="image/x-icon" href="/images/favicon.ico"> -->
+
+      <script src="/public/components/staticDesign/design.js"></script>
+      <script src="/public/components/dataCreator/dataCreator.js"></script>
+
+
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <!-- <script src="/public/components/jq/jq.js"></script> -->
+      <script src="/public/jquery/dist/jquery.min.js"></script>
+      <link rel="stylesheet" href="/public/fonts/css/all.min.css" />
+      <link rel="stylesheet" href="/public/bootstrap/dist/css/bootstrap.min.css" />
+      <script src="/public/bootstrap/dist/js/bootstrap.bundle.js"></script>
+      <script src="/public/<%= template %>/js/main.js"></script>
+
+    <link rel="stylesheet" href="/public/css/variables.css" />
+      <link rel="stylesheet" href="/public/css/sbk.css" />
+      <link rel="stylesheet" href="/public/css/util.css" />
+      
+      <script src="/public/js/sbk.js"></script>
+      <script src="/public/components/livegame/live-board.js"></script>
+
+      <script src="/public/socket.io/client-dist/socket.io.min.js"></script>
+      <script src="/public/components/siteReact/sbk.js"></script>
+      <link rel="icon" type="image/x-icon" href="/public/favicon.png" />
+
+    </head>
+    <script>
+      var socket;
+      var pageEvs = new MyEvent();
+    </script>
+
+    <% if(user.login) { %>
+      <script>
+        const userName = '<%- user.userName %>';
+      </script>
+      <% }else{ %>
+        <script>
+          const userName = '';
+        </script>
+        <% } %>
+
+          <body>
+            <div data-island="MUImainTheme"></div>

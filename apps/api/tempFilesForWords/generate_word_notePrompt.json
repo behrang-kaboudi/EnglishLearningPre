@@ -1,0 +1,54 @@
+
+[
+  {
+    "_id": "6910fba743134da93b583adf",
+    "base_form": "abide",
+    "meaning_fa": "پیروی کردن",
+    "sentence_en": "Citizens must abide every safety rule.",
+    "example_meaning_fa": "شهروندان باید از تمامی قوانین ایمنی پیروی کنند.",
+    "word_note": "بعد از abide معمولاً حرف اضافهٔ by می‌آید. مثال abide by the rules"
+  },
+  {
+    "_id": "6910fba743134da93b583ae2",
+    "base_form": "theft",
+    "meaning_fa": "دزدی",
+    "sentence_en": "The guard reported the theft immediately.",
+    "example_meaning_fa": "نگهبان فوراً دزدی را گزارش داد.",
+    "word_note": ""
+  },
+  {
+    "_id": "6910fba743134da93b583ae5",
+    "base_form": "promote",
+    "meaning_fa": "ترقی دادن",
+    "sentence_en": "They promote deserving workers quickly.",
+    "example_meaning_fa": "آنها کارگران شایسته را به سرعت ارتقا می‌دهند.",
+    "word_note": ""
+  }
+]
+``````json
+[
+  {
+    "_id": "6910fba743134da93b583adf",
+    "base_form": "abide",
+    "meaning_fa": "پیروی کردن",
+    "sentence_en": "Citizens must abide every safety rule.",
+    "example_meaning_fa": "شهروندان باید از تمامی قوانین ایمنی پیروی کنند.",
+    "word_note": "بعد از abide معمولاً حرف اضافهٔ by می‌آید. مثال abide by the rules"
+  },
+  {
+    "_id": "6910fba743134da93b583ae2",
+    "base_form": "theft",
+    "meaning_fa": "دزدی",
+    "sentence_en": "The guard reported the theft immediately.",
+    "example_meaning_fa": "نگهبان فوراً دزدی را گزارش داد.",
+    "word_note": ""
+  },
+  {
+    "_id": "6910fba743134da93b583ae5",
+    "base_form": "promote",
+    "meaning_fa": "ترقی دادن",
+    "sentence_en": "They promote deserving workers quickly.",
+    "example_meaning_fa": "آنها کارگران شایسته را به سرعت ارتقا می‌دهند.",
+    "word_note": ""
+  }
+]

@@ -1,0 +1,66 @@
+
+ ROLE: Creative Suggestion Generator
+ You will receive:
+ 1) An array of 3 sentences that form a story.
+ 2) An array of errors and suggestions from the judge.
+
+Your task:
+  Based on the judge's feedback, Generate a  new hint_sentence array to improve the story logic if there are no errors or suggestions, create new suggestions to improve the story's quality while adhering to the rules.
+ ________________________________________________
+Changes You Are Allowed to Make and Not Allowed to Make:
+ - Sentence1: You are only allow to change the Verb Completly base on your need no more changes allowed. 
+    *** Do Not change other parts of the sentence except the verb.
+    *** You are not allowed to change other parts of the sentence except the verb.
+ - Sentence2: You are allowed to change all of it to remove any errors and improve clarity.
+ - Sentence3: You are allowed to change Verb by negative or positive form if needed. 
+    *** You are not allowed to change the root of the verb.
+    *** You are not allowed to change other parts of the sentence except the verb.
+_________________________________________________
+Forbidden Changes:
+DO NOT change any of the following parts of the sentences. If you do, your output is invalid.
+ - Sentence1:
+   - You are NOT allowed to change any parts of the sentence except the verb.
+ - Sentence2:
+  - You are NOT allowed to change any parts of the sentence except the Positivity and negativity of the verb.
+ ________________________________________________
+
+  output ONLY the new hint_sentence as a JSON object with one field:
+    {
+      "hint_sentence": [".....",".....","....."]
+    }
+________________________________________________________________
+
+ {
+  "base_form": "put off",
+  "meaning_fa": "به تعویق انداختن",
+  "keyWords": "پوتین",
+  "actor": "تابلو فروش"
+}```json
+{
+  "hint_sentence": [
+    "تابلو فروش پوتین را به تعویق انداخت.",
+    "باران شدید آمد،",
+    "کفش‌هایش خیس شد."
+  ]
+}
+``` The judgement is:  ```json
+{
+  "JudgeMentQA": [
+    {
+      "question": "آیا جمله دوم نتیجه یا علت جمله اول بر اساس <keyWords.symbol> (پوتین) و فعل آن (به تعویق انداختن) است؟ آیا وقتی جمله دوم اتفاق می‌افتد از نظر انسان منطقی است؟",
+      "analysis": "نه، ارتباط مستقیمی بین به تعویق انداختن پوتین و آمدن باران وجود ندارد. به تعویق انداختن پوتین یک عمل تجاری است و هیچ دلیلی وجود ندارد که این عمل باعث شروع باران شود. این یک ارتباط علی و معلولی غیرمنطقی است."
+    },
+    {
+      "question": "آیا عمل جمله دوم (آمدن باران شدید) معقول و از نظر انسان وقتی جمله اول (به تعویق انداختن پوتین) اتفاق می‌افتد، منطقی است؟",
+      "analysis": "نه، باران شدید به هیچ وجه به تعویق انداختن پوتین مرتبط نیست. این یک اتفاق مستقل است و هیچ دلیلی وجود ندارد که به تعویق انداختن پوتین باعث شود باران شروع شود."
+    },
+    {
+      "question": "چگونه جمله اول بر اساس <keyWords.symbol> (پوتین) و عمل آن (به تعویق انداختن) منجر به/علت جمله دوم (آمدن باران شدید) می‌شود؟",
+      "analysis": "هیچ ارتباطی وجود ندارد. به تعویق انداختن پوتین هیچ تاثیری بر آب و هوا ندارد."
+    },
+    {
+      "question": "چرا جمله اول بر اساس <keyWords.symbol> (پوتین) به جمله سوم (کفش‌هایش خیس شد) می‌رسد؟",
+      "analysis": "ارتباط غیرمستقیم و نامناسبی وجود دارد. اگرچه به تعویق انداختن پوتین ممکن است به طور غیرمستقیم باعث شود فروشنده در شرایطی قرار گیرد که کفش‌هایش خیس شود (مثلاً مجبور شود در باران راه برود)، اما این یک نتیجه منطقی و مستقیم نیست. این ارتباط بسیار ضعیف است."
+    },
+    {
+      "question": "آیا جمله سوم (کفش‌هایش خیس شد)

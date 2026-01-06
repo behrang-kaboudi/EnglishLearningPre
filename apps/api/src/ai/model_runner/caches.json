@@ -1,0 +1,18 @@
+[
+  {
+    "displayName": "newSuggestionPrompt",
+    "cacheNameInServer": "cachedContents/4cbbi1z787bxixia3lcm28aitv6tuk8o13a4jzqg"
+  },
+  {
+    "displayName": "judgePromptForHintSentence",
+    "cacheNameInServer": "cachedContents/12iovw8zkoye9rhl7n9q8ovelbagf41ymalhple7"
+  },
+  {
+    "displayName": "mixSentencePrompt",
+    "cacheNameInServer": "cachedContents/ltagswgfdgqym0by9eqpu2l9w1pusb9es1u2hpd0"
+  },
+  {
+    "displayName": "judgePrompt",
+    "cacheNameInServer": "cachedContents/0jnff123mz8wbqxflrfyz8maxnhadtha7rzgsym6"
+  }
+]

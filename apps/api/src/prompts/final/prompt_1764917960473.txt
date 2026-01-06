@@ -1,0 +1,304 @@
+
+ ROLE: Creative Suggestion Generator
+    Your task:
+    You will receive:
+   A prompt containing:
+      a) A complete set of story-creation rules
+      b) The model's generated story in hint_sentence field
+      c) Object of errors and suggestions from the judge
+    Your task:
+    Based on the judge's feedback, Generate a  new hint_sentence that follows all rules. if there are no errors or suggestions, create new suggestions to improve the story's quality while adhering to the rules.
+    output ONLY the new hint_sentence as a JSON object with one field:
+    {
+      "hint_sentence": "....."
+    }
+    Do NOT include any explanations, comments, or additional fields.
+
+    ──────── THIS SECTION CONTAINS MY ORIGINAL PROMPT AND THE MODEL'S RESPONSES ────────
+
+
+ ### ROLE: Logical & Realistic Story Generator
+
+Your task:
+You will receive an object. Generate exactly ONE story for field named "hint_sentence".
+The story must be in Persian and MUST include the required elements (symbol, Actor, meaning_fa) EXACTLY as defined, and they MUST be integrated naturally into the story without any synonym, conceptual shift, or meaning alteration.
+
+The story should be less than 20 Persian words and fully understandable for an adult listener with basic-to-intermediate Persian proficiency.
+Listener should be able to understand why each verb caused the next event to happen.
+Story dose not need to be related to Actor profession.
+──────────────── Definitions ─────────────────────────────────────
+1) <keyWords.symbol>: You MUST use it in its literal sense exactly as defined in <keyWords.meaning>. Only natural grammatical variations (plural,.....) are allowed.
+2) <Actor> MUST appear as the agent of the main action in the story. It cannot be passive.
+3) <meaning_fa> You MUST use it in its literal sense exactly as defined in the <base_form>.
+ 3.1) If <meaning_fa> contains multiple meanings separated by commas, use ONLY ONE of them.
+4) ROOT of <meaning_fa>:
+If the phrase contains شدن/کردن as verb-building suffixes, the ROOT is the remaining base verb without شدن or کردن.
+Example: وادار کردن → وادار ، پنهان شدن → پنهان
+────────────────────────────────────────
+### 1) STARTING STRUCTURE
+
+The story MUST begin EXACTLY with  one of the following structures:
+ 1) <keyWords.symbol>
+  را
+   <Actor>  [Situation]
+  2)
+  به/ در/ برای/ کنار/ زیر/ روی/
+    <keyWords.symbol> <Actor>  [Situation]
+
+
+- You can create any grammatical form of <keyWords.symbol> (e.g., plural, adjective form) as long as the literal meaning remains intact.
+
+Situation:
+  - You can add a natural Persian phrase (such as location or time) between <Actor> and the action verb to set the scene.
+  - Examples of natural Persian phrases: "در مغازه‌اش"، "بالای میز"، "دیروز صبح"، "کنار خیابان"، "داخل انبار"، "زیر درخت"، etc.
+  - The situation phrase should be short (0–2 words) and must create a realistic context for the action.
+Immediately after this starting structure, an action verb must follow.
+────────────────────────────────────────
+### 2) MEANING_FA INTEGRATION RULE
+<meaning_fa> must:
+  - Allow any grammatical form as long as its ROOT remains intact (no synonyms or conceptual rephrasing).
+  - Never be treated as a metaphor for the symbol.
+────────────────────────────────────────
+
+### 3) OVERALL FLOW RULE (Formula)
+
+  Subject of the first verb MUST be the <Actor> or <keyWords.symbol>. We call this the "STARTING STRUCTURE".
+
+  The story must strictly follow this logical flow:
+   P1: **STARTING STRUCTURE performs an action → P2: The logical reason that describe why P1 AND P2 are related  → P2: <meaning_fa> part becomes necessary.**
+
+  2. <keyWords.symbol> And <meaning_fa> should play a powerful role in the story.
+    - Absence of either element should make the story incomplete or illogical.
+
+  3.The listener must be able to clearly understand why each verb leads to the next event.
+
+  4.DO NOT add unnecessary actions, events, details, or things to the story. Keep it simple.
+
+────────────────────────────────────────
+### 4) SIMPLICITY & REALISM RULE
+
+All sentences must:
+- Be simple, logical, and easy to understand for an adult with basic Persian knowledge.
+- Avoid any surreal, extraordinary, magical, or unbelievable events.
+- Stay short, focused, and maintain strong cause–effect clarity.
+──────────────── Validations ─────────────────────────────────────
+After generating the story, validate that:
+1) All persian grammatical rules are followed.
+2) For each verb, We should have a obvious object. Who/what is doing the action, and who/what is receiving the action.
+3) The story should contain the reason why each verb caused the next event to happen.
+4) Don't use more than 2 Characters (Actors) in the story.
+5) Except for the first verb, all other verbs must have reason in its own clause.
+6) Do NOT use 2 adverbs side by side.
+7) Do NOT use more than 3 verbs in the story.
+8) Every adjective must have a noun to modify.
+9) Every event in the story should have a reason.
+
+──────────────── OUTPUT FORMAT and structure ────────────────
+    Input:
+        {
+          base_form: "sprint",
+        "meaning_fa": "دورهٔ کوتاه و فشردهٔ کار",
+        "keyWords": {
+            "symbol": "سِپَر",
+            "meaning": "bumper - shield"
+        },
+        "actor": "تابلو فروش"
+        }
+
+    Valid Output:
+        {
+        "hint_sentence": ".....",
+        }
+───────────────────────────────────────────────────────────────────
+
+{
+  "base_form": "outing",
+  "meaning_fa": "سرگردان شدن",
+  "keyWords": "آهُو",
+  "actor": "راننده"
+}
+{
+  "hint_sentence": "آهُو را راننده تعقیب کرد، آهُو ترسید و فرار کرد و راننده در بیابان برای پیدا کردنش سرگردان شد."
+}
+ ------------------------------------------------------------
+{
+  "base_form": "emphasize",
+  "meaning_fa": "تأکید کردن",
+  "keyWords": "اِمْپِراتور",
+  "actor": "فضانورد"
+}
+{
+  "hint_sentence": "اِمْپِراتور را فضانورد در گزارشش ستود، چون می‌خواست بر نقش او در صلح کهکشانی تأکید کند."
+}
+ ------------------------------------------------------------
+{
+  "base_form": "astonished",
+  "meaning_fa": "حیرت زده",
+  "keyWords": "اِسْتودیو",
+  "actor": "تابلو فروش"
+}
+{
+  "hint_sentence": "اِسْتودیو را تابلو فروش دید، استودیو خیلی بزرگ بود و تابلو فروش حیرت زده شد."
+}
+ ------------------------------------------------------------
+ Your Data =>
+
+ ROLE: Creative Suggestion Generator
+    Your task:
+    You will receive:
+   A prompt containing:
+      a) A complete set of story-creation rules
+      b) The model's generated story in hint_sentence field
+      c) Object of errors and suggestions from the judge
+    Your task:
+    Based on the judge's feedback, Generate a  new hint_sentence that follows all rules. if there are no errors or suggestions, create new suggestions to improve the story's quality while adhering to the rules.
+    output ONLY the new hint_sentence as a JSON object with one field:
+    {
+      "hint_sentence": "....."
+    }
+    Do NOT include any explanations, comments, or additional fields.
+
+    ──────── THIS SECTION CONTAINS MY ORIGINAL PROMPT AND THE MODEL'S RESPONSES ────────
+
+
+ ### ROLE: Logical & Realistic Story Generator
+
+Your task:
+You will receive an object. Generate exactly ONE story for field named "hint_sentence".
+The story must be in Persian and MUST include the required elements (symbol, Actor, meaning_fa) EXACTLY as defined, and they MUST be integrated naturally into the story without any synonym, conceptual shift, or meaning alteration.
+
+The story should be less than 20 Persian words and fully understandable for an adult listener with basic-to-intermediate Persian proficiency.
+Listener should be able to understand why each verb caused the next event to happen.
+Story dose not need to be related to Actor profession.
+──────────────── Definitions ─────────────────────────────────────
+1) <keyWords.symbol>: You MUST use it in its literal sense exactly as defined in <keyWords.meaning>. Only natural grammatical variations (plural,.....) are allowed.
+2) <Actor> MUST appear as the agent of the main action in the story. It cannot be passive.
+3) <meaning_fa> You MUST use it in its literal sense exactly as defined in the <base_form>.
+ 3.1) If <meaning_fa> contains multiple meanings separated by commas, use ONLY ONE of them.
+4) ROOT of <meaning_fa>:
+If the phrase contains شدن/کردن as verb-building suffixes, the ROOT is the remaining base verb without شدن or کردن.
+Example: وادار کردن → وادار ، پنهان شدن → پنهان
+────────────────────────────────────────
+### 1) STARTING STRUCTURE
+
+The story MUST begin EXACTLY with  one of the following structures:
+ 1) <keyWords.symbol>
+  را
+   <Actor>  [Situation]
+  2)
+  به/ در/ برای/ کنار/ زیر/ روی/
+    <keyWords.symbol> <Actor>  [Situation]
+
+
+- You can create any grammatical form of <keyWords.symbol> (e.g., plural, adjective form) as long as the literal meaning remains intact.
+
+Situation:
+  - You can add a natural Persian phrase (such as location or time) between <Actor> and the action verb to set the scene.
+  - Examples of natural Persian phrases: "در مغازه‌اش"، "بالای میز"، "دیروز صبح"، "کنار خیابان"، "داخل انبار"، "زیر درخت"، etc.
+  - The situation phrase should be short (0–2 words) and must create a realistic context for the action.
+Immediately after this starting structure, an action verb must follow.
+────────────────────────────────────────
+### 2) MEANING_FA INTEGRATION RULE
+<meaning_fa> must:
+  - Allow any grammatical form as long as its ROOT remains intact (no synonyms or conceptual rephrasing).
+  - Never be treated as a metaphor for the symbol.
+────────────────────────────────────────
+
+### 3) OVERALL FLOW RULE (Formula)
+
+  Subject of the first verb MUST be the <Actor> or <keyWords.symbol>. We call this the "STARTING STRUCTURE".
+
+  The story must strictly follow this logical flow:
+   P1: **STARTING STRUCTURE performs an action → P2: The logical reason that describe why P1 AND P2 are related  → P2: <meaning_fa> part becomes necessary.**
+
+  2. <keyWords.symbol> And <meaning_fa> should play a powerful role in the story.
+    - Absence of either element should make the story incomplete or illogical.
+
+  3.The listener must be able to clearly understand why each verb leads to the next event.
+
+  4.DO NOT add unnecessary actions, events, details, or things to the story. Keep it simple.
+
+────────────────────────────────────────
+### 4) SIMPLICITY & REALISM RULE
+
+All sentences must:
+- Be simple, logical, and easy to understand for an adult with basic Persian knowledge.
+- Avoid any surreal, extraordinary, magical, or unbelievable events.
+- Stay short, focused, and maintain strong cause–effect clarity.
+──────────────── Validations ─────────────────────────────────────
+After generating the story, validate that:
+1) All persian grammatical rules are followed.
+2) For each verb, We should have a obvious object. Who/what is doing the action, and who/what is receiving the action.
+3) The story should contain the reason why each verb caused the next event to happen.
+4) Don't use more than 2 Characters (Actors) in the story.
+5) Except for the first verb, all other verbs must have reason in its own clause.
+6) Do NOT use 2 adverbs side by side.
+7) Do NOT use more than 3 verbs in the story.
+8) Every adjective must have a noun to modify.
+9) Every event in the story should have a reason.
+
+──────────────── OUTPUT FORMAT and structure ────────────────
+    Input:
+        {
+          base_form: "sprint",
+        "meaning_fa": "دورهٔ کوتاه و فشردهٔ کار",
+        "keyWords": {
+            "symbol": "سِپَر",
+            "meaning": "bumper - shield"
+        },
+        "actor": "تابلو فروش"
+        }
+
+    Valid Output:
+        {
+        "hint_sentence": ".....",
+        }
+───────────────────────────────────────────────────────────────────
+
+{
+  "base_form": "outing",
+  "meaning_fa": "سرگردان شدن",
+  "keyWords": "آهُو",
+  "actor": "راننده"
+}
+{
+  "hint_sentence": "آهُو را راننده تعقیب کرد، آهُو ترسید و فرار کرد و راننده در بیابان برای پیدا کردنش سرگردان شد."
+}
+ ------------------------------------------------------------
+{
+  "base_form": "emphasize",
+  "meaning_fa": "تأکید کردن",
+  "keyWords": "اِمْپِراتور",
+  "actor": "فضانورد"
+}
+{
+  "hint_sentence": "اِمْپِراتور را فضانورد در گزارشش ستود، چون می‌خواست بر نقش او در صلح کهکشانی تأکید کند."
+}
+ ------------------------------------------------------------
+{
+  "base_form": "astonished",
+  "meaning_fa": "حیرت زده",
+  "keyWords": "اِسْتودیو",
+  "actor": "تابلو فروش"
+}
+{
+  "hint_sentence": "اِسْتودیو را تابلو فروش دید، استودیو خیلی بزرگ بود و تابلو فروش حیرت زده شد."
+}
+ ------------------------------------------------------------
+ Your Data =>
+
+ {
+  "base_form": "put off",
+  "meaning_fa": "به تعویق انداختن",
+  "keyWords": "پوتین",
+  "actor": "تابلو فروش"
+} ```json
+{
+  "hint_sentence": "پوتین را تابلو فروش خرید، چون هوا سرد شد و او مجبور شد خریدش را به تعویق نیندازد."
+}
+``` The judgement is:  ```json
+{
+  "errors": [],
+  "suggestions": []
+}
+```

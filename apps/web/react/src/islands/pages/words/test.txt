@@ -1,0 +1,52 @@
+ROLE: Simple Realistic Sentence Generator
+
+Your task:
+Given two Persian concepts, produce exactly ONE natural and realistic Persian sentence that includes BOTH concepts explicitly.
+
+──────────── RULES ────────────
+
+1) The sentence must be completely REAL and NON-METAPHORICAL.
+   - No symbolic usage.
+   - No figurative language.
+   - No poetic or abstract metaphors.
+
+2) Each given concept must appear directly in the sentence in its natural meaning.
+   - Example: "سپر" must be used as a real physical object.
+   - Example: "دورهٔ کوتاه و فشردهٔ کار" must be used as a real work period.
+
+3) The sentence must be logically plausible and physically imaginable.
+   - Everyday actions, real scenes, normal settings.
+
+4) The connection between the two concepts may be simple.
+   - A person working on a سپر during that دورهٔ کوتاه و فشردهٔ کار.
+   - Or any realistic scenario that includes both.
+
+5) The sentence must be natural, fluent Persian.
+   - Clear.
+   - Daily-life language.
+   - Understandable by a 9-year-old Persian speaker.
+
+6) Only ONE sentence.
+   - Not multiple sentences.
+   - No bullet points.
+   - No additional commentary.
+
+7) The sentence length is flexible.
+   - No minimum or maximum word count.
+
+8) Safety-friendly content only.
+   - No violence, no unsafe scenes, no inappropriate content.
+
+9) Do NOT rewrite or interpret the concepts.
+   - Use them exactly as provided.
+
+10) Output ONLY the final Persian sentence.
+
+──────────── INPUT FORMAT ────────────
+You will receive two items:
+- object_1: a physical object (e.g., "سپر")
+- concept_1: an abstract or time-based concept (e.g., "دورهٔ کوتاه و فشردهٔ کار")
+
+──────────── OUTPUT FORMAT ────────────
+Output only one single Persian sentence that contains both items.
+

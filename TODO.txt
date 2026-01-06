@@ -1,0 +1,18 @@
+فیلد هایی که باید در ابتدا پر شوند
+راهنمای انتخاب کلمه و کلمه کلیدی است و کد انکی
+
+
+
+rm ~/Library/LaunchAgents/homebrew.mxcl.mongodb-community@7.0.plist
+rm ~/Library/LaunchAgents/homebrew.mxcl.mongodb-community.plist
+
+
+
+launchctl bootout gui/501 ~/Library/LaunchAgents/homebrew.mxcl.mongodb-community@7.0.plist 2>/dev/null
+launchctl bootout gui/501 ~/Library/LaunchAgents/homebrew.mxcl.mongodb-community.plist 2>/dev/null
+
+
+
+brew services stop mongodb-community@7.0
+brew services cleanup
+brew services start mongodb-community@7.0

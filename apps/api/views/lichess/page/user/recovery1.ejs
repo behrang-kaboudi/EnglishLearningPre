@@ -1,0 +1,65 @@
+<%- include('../../share/superheader') -%> <%- include('../../component/mainnav') -%>
+
+<div class="container">
+  <div class="row justify-content-center" style="direction: ltr">
+    <div class="text-right col-md-6 col-lg-5">
+      <div class="wg-box">
+        <div class="wg-title h4">Recover Password:</div>
+        <div class="wg-inner">
+          <div class="mb-3 mx-3 row">
+            <li id="formErrors" class="h6 d-none text-danger"></li>
+          </div>
+          <div class="mb-3 row">
+            <label for="email" class="form-label"> Mail : </label>
+            <div class="">
+              <input type="text" class="form-control dir-ltr" id="email" />
+            </div>
+          </div>
+
+          <button onclick="submitForm()" class="btn btn-primary mb-3" style="width: 100%">
+            Recover
+          </button>
+        </div>
+        <div class="wg-footer">
+          <div class="mb-3 mx-4" style="font-size: large">
+            <a href="/user/login/"> Login </a>
+            <br />
+            <a href="/user/register/"> Register </a><br />
+            <a> Login with Mail </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+  function submitForm() {
+    let email = document.getElementById('email').value;
+    let obj = { email };
+
+    fetch('/user/recovery', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({
+        email,
+      }),
+    })
+      .then((res) => res.json())
+      .then((data) => ok(data));
+    function ok(res) {
+      let resObj = res;
+      console.log(resObj, 'resObj');
+
+      if (!resObj.state) {
+        let erElement = document.getElementById('formErrors');
+        erElement.innerText = resObj.message;
+        erElement.classList.remove('d-none');
+      } else {
+        window.location.href = resObj.message; // // window.location.href="http://www.w3schools.com" ;
+      }
+    }
+  }
+</script>
+<%- include('../../share/superfooter') -%>

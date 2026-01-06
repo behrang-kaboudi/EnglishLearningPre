@@ -1,0 +1,23 @@
+db.words.updateOne(
+  { _id: ObjectId("690caa47fc187008ebd56438") },
+  {
+    $set: {
+      keyWords: "اِبلیس",
+      base_form: "abide",
+      meaning_fa: "پِیروی کَردَن",
+      common_error:
+        "یادگیرندگان مَعمولاً بِه‌جای حَرفِ اَضافهٔ (by)، اَز (to) اِستِفاده می‌کُنَند زِیرا دَر فارسی اَز حَرفِ اَضافهٔ «اَز» یا «بِه» اِستِفاده می‌شود. ✗ *abide to the law* → ✓ *abide by the law*",
+      word_note:
+        "مَعمولاً با حَرفِ اَضافهٔ (by) بِه‌کار می‌رَوَد. مِثال: abide by the rules.",
+      other_meanings_en: "follow, obey",
+      pos: "verb",
+      anki_link_id: "1730899200_527",
+      concept_explained:
+        "این واژه بِیشتَر دَر زَمیـنه‌هـای رَسمی و قانونـی بِرای بَیانِ اِلتِزام بِه رِعایَتِ قانون یا مُقَرَّرات اِستِفاده می‌شود، دَر حالی‌کِه دَر فارسی «پِیروی کَردَن» کَاربُردی عُمومی‌تَر دارَد.",
+      sentence_en: "You must abide by the law.",
+      mixed_sentence: "You must پِیروی کَردَن by the law.",
+      mixed_sentence_fa: "تو بایَد abide اَز قانون.",
+      example_meaning_fa: "تو بایَد اَز قانون پِیروی کُنی."
+    }
+  }
+);

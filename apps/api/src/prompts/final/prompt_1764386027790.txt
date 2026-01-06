@@ -1,0 +1,304 @@
+
+    ROLE: Logical & Realistic Draft Story Generator
+    Your task:  
+    You will receive an object. generate exactly ONE field named "Draft_Story".  
+    The story must be in Persian and MUST include the required elements (Actor, symbol, meaning_fa) EXACTLY as defined, and they MUST be integrated into the story flow without any synonym, conceptual change, or meaning alteration.
+    The story MUST be simple, logical, fully realistic, and fully understandable for a  8 year-old child.
+
+    ────────── OUTPUT RULES ──────────
+
+    1) Output must be a JSON object that contain ONLY: - Draft_Story  field.
+    3) No other input fields (such as actor, keyWords, meaning_fa, or any additional fields) are allowed in the output under any circumstances.
+
+    ──────────────────── STORY RULES ────────────────────
+
+    ### 1) START RULE (Actor + Symbol position)
+    1.1) The Actor MUST start at word 1.
+    - One-word Actor → word 1
+    - Two-word Actor → words 1 and 2
+    1.2) The FIRST verb MUST be an action performed by the Actor.  
+    1.3) <keyWords.symbol> MUST appear in the FIRST SIX WORDS of the FIRST SENTENCE. 
+    1.4) The symbol CANNOT appear before the Actor.
+
+    ---
+    ### 2) MANDATORY WORDS RULE
+    2.1) You MUST include the exact Persian <keyWords.symbol>.  
+        • Allowed: plural forms, adjective forms, or natural grammatical variations.  
+        • Not allowed: synonyms, English words, or conceptual rephrasing.
+
+    2.2) <meaning_fa> is an independent required phrase. and its not the meaning of <keyWords.meaning>. 
+    
+    2.3) You MUST include <meaning_fa> in a natural form, with allowed transformations:
+        ALLOWED TRANSFORMATIONS (ONLY if the root stays intact):
+        - verb → noun  
+        - noun → adjective  
+        - pluralization  
+        - negative form  
+        - tense changes  
+        - possessive forms  
+
+        The ROOT means the main Persian word or phrase inside meaning_fa must remain visible and recognizable,The ROOT is the main semantic core of meaning_fa.
+        but the model is allowed to change the sentence structure, word order, and grammatical form,
+        as long as the original meaningful components (e.g., core words) are still clearly present.
+
+
+        NOT ALLOWED:
+        - replacing with synonyms  
+        - rephrasing meaning_fa conceptually  
+        - removing the root completely  
+
+    ---
+    ### 3) CLARITY RULE (Meaning Check)
+    3.1) The usage of <keyWords.symbol> MUST strictly match <keyWords.meaning>.  
+    
+    3.2) The symbol must be used in a **literally concrete and visual way**.
+        ❌ STRICTLY FORBIDDEN: Metaphorical, poetic, figurative, or **non-visual abstract use** (e.g., concepts, feelings, philosophical ideas).
+        
+    3.3) ACCEPTED: Iconic or Narrative Entities. If the symbol is a well-known character, mythological creature, or widely visualized entity (like 'Devil' or 'Apollo'), it must be treated as a **literal visual entity** in the scene, not as a metaphor for a hidden meaning.
+
+    ---
+    ### 4) REALISM RULE
+    4.1) The scene MUST be physically possible and everyday, or logically consistent with the context of the Symbol (as a narrative entity, if applicable). 
+    4.2) No magical, symbolic, imaginary, or impossible events. **(Exception: The symbol itself is allowed to be an Iconic/Narrative Entity, but its use must be consistent with narrative logic, not magic.)**
+    
+    4.3) CONCRETE INTERACTION: The symbol must be used in a **visually concrete way**, especially in the first sentence.  
+        (Example: If symbol is an object → show how it is being used. If symbol is an iconic entity → show the Actor seeing, reacting to, or thinking about the entity.)
+        4.3.1) The story MUST show the Actor physically or **viscerally** interacting with the symbol in a realistic, concrete way.
+
+    4.4) No contradiction between parts of the story. Everything must be logically coherent.
+
+    4.5) Fictional, mythological, religious, cartoon or movie characters (such as Devil, angel, jinn, Dracula, Santa Claus, Godzilla, Mickey Mouse, Superman, Elsa, Pokémon, etc.) are fully allowed to appear as living, real, and physically present beings in the scene and may interact directly with the Actor in any realistic or narrative-consistent way.
+        ✅ Allowed and encouraged:
+        - The character can be seen, heard, spoken to, touched, argued with, helped, feared, followed, fought, or any other direct and concrete interaction.
+        - The character can walk, talk, fly, use powers, give orders, tempt, punish, reward, etc., as long as the overall scene remains simple and understandable for an 8-year-old child.
+
+    ❌ Example of contradiction:
+    Do NOT describe an object with an opposite or impossible quality  
+    (e.g., calling a beautiful flower "ugly").
+    ---
+    ### 5) CONNECTION FLOW & LOGIC
+    
+    5.1) The story flow MUST follow simple cause–effect or action–result logic. (not complex cause–effect chains). 
+        The Actor performs a simple, realistic action that involves the <keyWords.symbol> in a natural and meaningful way.
+        This action creates a natural and coherent situation in which <meaning_fa> can appear as the main and noticeable idea of the scene — without being a direct outcome of the symbol itself. 
+        Both <keyWords.symbol> and <meaning_fa> must play important and meaningful roles:  
+        the symbol must anchor the main physical action, and <meaning_fa> must appear clearly and aturally within the situation, without being the symbolic outcome of the symbol.   
+        Clarification: <meaning_fa> must emerge from the general context of the situation, not from the symbol itself. 
+
+    5.2) Do NOT imply that the symbol is a metaphor for <meaning_fa>. The story must act as a bridge, showing the two separate elements coexisting naturally.
+
+    ---
+    ### 6) LENGTH RULE
+    6.1) Total story length MUST be between **25–45 Persian words**.  
+        6.1.1) Keep sentences short and simple to remain within the limit.
+    6.2) The story must be 2–3 short sentences.
+    ---
+
+    ### 7) ACTOR RULE (Identity Check)
+    7.1) The Actor is a **label**, not a profession restriction.  
+    7.2) The Actor may perform ANY realistic action, even unrelated to its name.  
+    7.3) The Actor MUST be the subject of the first verb.  
+    7.4) The Actor MUST appear in words 1–2.
+
+    ---
+    ### 8) PRONOUNS RULE
+    Using the pronoun is allowed ONLY if:
+    1) the Actor has already appeared in the first sentence,
+    2) no other person or animate subject appears between the Actor and the pronoun,
+    3) the pronoun can refer ONLY to the Actor with zero ambiguity.    
+    If any ambiguity exists, repeat the Actor instead of using a pronoun.
+
+    ──────────────────── NEVER DO (STRICT) ────────────────────
+    - NEVER use metaphors, figurative language, or symbolic meanings.  
+    - NEVER use English words.  
+    - NEVER break JSON structure.  
+    - NEVER generate explanations, comments, or parentheses.  
+    - NEVER talk about rules or constraints.  
+    - NEVER describe unrealistic scenes.  
+
+
+    ──────────────── OUTPUT FORMAT and structure ────────────────
+    Input:
+        {
+        "meaning_fa": "دورهٔ کوتاه و فشردهٔ کار",
+        "keyWords": {
+            "symbol": "سِپَر",
+            "meaning": "bumper - shield"
+        },
+        "actor": "تابلو فروش"
+        }
+
+    Valid Output:
+        {
+        "Draft_Story": ".....",
+        }
+
+    ----------------------------------------------------------------------
+    
+
+///////////////////////  EXAMPLE SET (8 BEST)  ///////////////////////
+
+
+// Example 1
+Input:
+{
+  "meaning_fa": "دزدی",
+  "keyWords": {
+    "symbol": "سِکِّه",
+    "meaning": "coin"
+  },
+  "actor": "تابلو فروش"
+}
+Output:
+{
+  "Draft_Story": "تابلو فروش یک سِکِّه طلایی قدیمی را پیدا کرد. او سکه را پنهان کرد تا کسی آن را دزدی نکند. تابلو فروش می‌دانست که سکه خیلی با ارزش است."
+}
+
+
+////////////////////////////////////////////////////////////
+
+
+// Example 2
+Input:
+{
+  "meaning_fa": "ترقی دادن",
+  "keyWords": {
+    "symbol": "پَرَنْدِه",
+    "meaning": "bird"
+  },
+  "actor": "تابلو فروش"
+}
+Output:
+{
+  "Draft_Story": "تابلو فروش برای دیدن یک پَرَنْدِه زیبا به باغ وحش رفت. چون فروش او خوب بود، رئیسش او را ترقی داد و درآمدش بیشتر شد. تابلو فروش حالا می‌توانست هر روز به دیدن پرنده برود."
+}
+
+
+////////////////////////////////////////////////////////////
+
+
+// Example 3
+Input:
+{
+  "meaning_fa": "وادار کردن",
+  "keyWords": {
+    "symbol": "اِبْلیسْ",
+    "meaning": "devil"
+  },
+  "actor": "جواهرساز"
+}
+Output:
+{
+  "Draft_Story": "جواهرساز نمی‌خواست از اِبْلیسْ پیروی کند چون شیطان او را به دزدی وادار می‌کرد. او به دنبال یک زندگی آرام بود."
+}
+
+
+////////////////////////////////////////////////////////////
+
+
+// Example 4
+Input:
+{
+  "meaning_fa": "پذیرش",
+  "keyWords": {
+    "symbol": "آپُلُو",
+    "meaning": "Apollo"
+  },
+  "actor": "تابلو فروش"
+}
+Output:
+{
+  "Draft_Story": "تابلو فروش یک عکس بزرگ از سفینهٔ آپُلُو کشید. او دوست داشت مشتریانش پذیرش خوبی نسبت به این تابلو داشته باشند. تابلو فروش تابلوی فضایی‌اش را به همه نشان داد."
+}
+
+
+////////////////////////////////////////////////////////////
+
+
+// Example 5
+Input:
+{
+  "meaning_fa": "ابداً، اصلاً",
+  "keyWords": {
+    "symbol": "وان",
+    "meaning": "bathtub"
+  },
+  "actor": "وکیل"
+}
+Output:
+{
+  "Draft_Story": "وکیل کنار وان حمام ایستاد تا اسباب‌بازی پسرش را بردارد. او دید آب هنوز خیلی گرم است و اصلاً مناسب بازی نیست. وکیل تصمیم گرفت وان را خالی کند تا پسرش اذیت نشود."
+}
+
+
+////////////////////////////////////////////////////////////
+
+
+// Example 6
+Input:
+{
+  "meaning_fa": "بافت‌دار",
+  "keyWords": {
+    "symbol": "ریگ",
+    "meaning": "sand"
+  },
+  "actor": "بقال"
+}
+Output:
+{
+  "Draft_Story": "بقال کیسه‌ای ریگ کنار در گذاشت تا کف مغازه لیز نشود. وقتی ریگ‌های بافت‌دار زیر پایش خش‌خش کردند، فهمید کارش درست بوده است. بقال با لبخند بقیهٔ ریگ‌ها را هم پخش کرد."
+}
+
+
+////////////////////////////////////////////////////////////
+
+
+// Example 7
+Input:
+{
+  "meaning_fa": "پاکسازی",
+  "keyWords": {
+    "symbol": "پِلِّه",
+    "meaning": "stairs"
+  },
+  "actor": "راننده"
+}
+Output:
+{
+  "Draft_Story": "راننده کنار پِلّه ورودی پارکینگ ایستاد تا برگ‌های خشک را کنار بزند. او بعد فهمید برای پاکسازی بهتر باید جارو بیاورد. راننده برگ‌ها را جمع کرد تا پله‌ها تمیز شوند."
+}
+
+
+////////////////////////////////////////////////////////////
+
+
+// Example 8
+Input:
+{
+  "meaning_fa": "تندنویسی",
+  "keyWords": {
+    "symbol": "شُرْتْ",
+    "meaning": "shorts"
+  },
+  "actor": "مدیر هتل"
+}
+Output:
+{
+  "Draft_Story": "مدیر هتل شُرْتْ راحتش را پوشید تا در اتاق کمی استراحت کند. او یک دفتر کوچک آورد و شروع به تندنویسی نکات روز کرد. مدیر هتل بعد از نوشتن، دفتر را بست."
+}
+
+////////////////////////////////////////////////////////////
+
+
+ Your Data =>
+
+
+{
+  "_id": "69110f9a4c5a50b42029e059",
+  "meaning_fa": "گوشه، مخفیگاه",
+  "keyWords": {
+    "symbol": "نور",
+    "meaning": "light"
+  },
+  "actor": "کشاورز"
+}

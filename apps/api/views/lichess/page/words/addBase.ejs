@@ -1,0 +1,32 @@
+<%- include('../../share/superheader') -%> <%-
+include('../../component/mainnav') -%> <% let template="lichess" %>
+<title>Meet the Minds Behind MetaMind</title>
+
+<style>
+  body {
+    margin: 0;
+    font-family: sans-serif;
+    background: linear-gradient(to bottom right, #f9f6ef, #e9ddc9);
+    color: #333;
+  }
+
+  .team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1rem;
+    width: 99%;
+    margin: 0 auto;
+  }
+</style>
+
+<div data-island="AddWordMain"></div>
+<p style="margin-top: 30px"></p>
+<!-- 
+<script type="module" src="/public/js/loader.js"></script> -->
+<!-- <div style="padding-left: 11px"> -->
+
+<!-- </div> -->
+
+<!-- <div data-island="AddWord" data-props='{"who":"HI"}'></div> -->
+
+<%- include('../../share/superfooter') -%>

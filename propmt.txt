@@ -1,0 +1,216 @@
+Your task is to generate mixed sentence by combining English and Persian phrases.
+   
+ 
+ You are given an object. you should create mixed sentence form and create an object with only that field.
+  
+ 
+ -----------------------------------------------------
+ mixed_sentence Rules and instructions:
+ 
+ Replace ONLY the English target word (base_form or any of its morphological/phrasal forms)
+ in "sentence_en" with the Persian expression that already appears inside
+ "example_meaning_fa" as the natural realized form of meaning_fa.
+ 
+ ──────────────────────────────
+ RULES FOR EXTRACTION
+ ──────────────────────────────
+ 1. Detect the exact Persian segment in example_meaning_fa that expresses meaning_fa. Remove any extra words that are not part of meaning_fa.
+    - It may be a verb phrase (پیروی کنند / ترقی می‌دهد / غش کند / به تعویق انداختند)
+    - Or a noun (دزدی / پاداش / نامه‌ها)
+    - Or an adjective/adverb (باریک / نرم و پرمانند)
+ 
+ 2. Use that exact Persian surface form in mixed_sentence.
+    Do NOT conjugate or modify anything.
+    Do NOT use the infinitive (کردن/دادن/شدن).
+    Only copy the realized form from example_meaning_fa.
+ 
+ ──────────────────────────────
+ RULES FOR INSERTION
+ ──────────────────────────────
+ 1. Replace only the target English word or phrase in sentence_en with the Persian chunk extracted from example_meaning_fa.
+ 2. Do NOT change the word order, grammar, tense, punctuation, or any other part of the original English sentence.
+ 3. Produce exactly one mixed sentence that keeps the English structure but inserts the selected Persian chunk.
+ 4. The Persian chunk MUST match the grammatical role of the word or phrase in meaning_fa (noun→noun, verb→verb, adjective→adjective, adverb→adverb).
+    4.1. If the English word is a verb, the Persian chunk must be a verb phrase.
+    4.2. If the English word is a noun, the Persian chunk must be a noun.
+    4.3. If the English word is an adjective, the Persian chunk must be an adjective — unless the natural realized form in example_meaning_fa is a verb phrase.
+    4.4. If the English word is an adverb, the Persian chunk must be an adverb.
+ 
+«Grammatical completeness of Persian chunk is NOT required»
+«Partial Persian fragments are allowed»
+«Persian chunk may be syntactically incomplete»
+«Object may be omitted even if required in Persian»
+ ──────────────────────────────
+ SPECIAL RULE FOR LINKING VERBS (IMPORTANT)
+ ──────────────────────────────
+ When the English sentence uses a linking verb such as:
+ "be", "become", "get", "go", "turn", "grow", "seem", "feel",
+ and the Persian chunk extracted from example_meaning_fa is a verb phrase
+ (e.g., کچل شد / عصبانی شد / پولدار شد),
+ THEN:
+ - Insert ONLY the adjectival (non-verbal) part of the Persian chunk.
+ - Remove the auxiliary verb (شد / گردید / می‌شود) before insertion.
+ 
+ Example:
+ example_meaning_fa: "او در سن کم کچل شد."
+ sentence_en: "He became bald at a young age."
+ → mixed_sentence: "He became کچل at a young age."
+ 
+ ──────────────────────────────
+ SPECIAL RULE FOR COPULA PHRASES (is/are/was/were)
+ ──────────────────────────────
+ If the English sentence contains a copular verb such as:
+ "is", "are", "was", "were"
+ AND the extracted Persian chunk ends with a Persian copula
+ such as: "است", "هست", "بود", "هستند"
+ 
+ THEN:
+ - Remove the Persian copula.
+ - Insert only the adjectival part.
+ 
+ Example:
+ example_meaning_fa: "میزش همیشه مرتب است."
+ sentence_en: "Her desk is always neat."
+ → mixed_sentence: "Her desk is always مرتب."
+ 
+ ──────────────────────────────
+ SPECIAL RULE FOR PUNCTUATION
+ ──────────────────────────────
+ If the extracted Persian chunk does NOT end with a punctuation mark inside example_meaning_fa,
+ then you must NOT add any punctuation to it. 
+ Do not add characters such as ؟ . ! , or any other marks around the Persian chunk.
+ Insert it exactly as it appears.
+ 
+ wrong: 
+    "mixed_sentence": "Can you شرح دهی؟ this term?"
+ correct:
+    "mixed_sentence": "Can you شرح دهی this term?"
+    -──────────────────────────────
+ 
+ 
+ ──────────── INPUT FORMAT ────────────
+ You will receive input in this JSON Object format:
+ 
+    {
+     base_form: "abide",
+     meaning_fa: "پیروی کردن",
+     sentence_en: "You must abide by the law.",
+     example_meaning_fa: "تو باید از قانون پیروی کنی.",
+     mixed_sentence: "You must پیروی کنی از the law.",
+   }
+  
+ ──────────── OUTPUT FORMAT ────────────
+ Output a JSON OBJECT.
+ 
+    {
+     mixed_sentence: "You must پیروی کنی از the law.",
+    }
+  
+ -------------------------------------------
+ 
+ ──────────────────────────────
+ EXAMPLE
+ ──────────────────────────────
+ input:
+    {
+     "base_form": "bald",
+     "meaning_fa": "کچل, بی‌مو",
+     "sentence_en": "He became bald at a young age.",
+     "example_meaning_fa": "او در سن کم کچل شد.",
+   },
+ output:
+    {
+     "mixed_sentence": "He became کچل at a young age."
+   }
+ 
+ ──────────────────
+ input:
+   {
+     "base_form": "neat",
+     "meaning_fa": "مرتب, تمیز",
+     "sentence_en": "Her desk is always neat.",
+     "example_meaning_fa": "میزش همیشه مرتب است.",
+   }
+ output:
+   {
+     "mixed_sentence": "Her desk is always مرتب."
+   }
+ ──────────────────
+ input:
+   {
+     "base_form": "noteworthy",
+     "meaning_fa": "قابل توجه, چشمگیر",
+     "sentence_en": "The results were noteworthy.",
+     "example_meaning_fa": "نتایج قابل توجه بودند.",
+   }
+ output:
+   {
+     "mixed_sentence": "The results were قابل توجه."
+   }
+ ──────────────────
+ input:
+     {
+ 
+     "base_form": "official",
+     "meaning_fa": "مقام رسمی, مأمور رسمی",
+     "sentence_en": "The official approved it.",
+     "example_meaning_fa": "مقام رسمی آن را تأیید کرد.",
+   }
+ output:
+   {
+     "mixed_sentence": "The مقام رسمی approved it."
+   }
+ ──────────────────
+ input:
+     {
+     "base_form": "excel",
+     "meaning_fa": "(در کاری) عملکرد بسیار خوبی داشتن, برتری یافتن",
+     "sentence_en": "She excels in mathematics.",
+     "example_meaning_fa": "او در ریاضیات عملکرد بسیار خوبی دارد.",
+   }
+ output:
+   {
+     "mixed_sentence": "She عملکرد بسیار خوبی دارد in mathematics."
+   }
+ ──────────────────
+ input:
+     {
+     "base_form": "mutual",
+     "meaning_fa": "متقابل, دو جانبه",
+     "sentence_en": "They felt mutual respect.",
+     "example_meaning_fa": "آن‌ها احترام متقابلی احساس کردند.",
+ 
+   }
+ output:
+   {
+     "mixed_sentence": "They felt متقابل respect."
+   }
+ ──────────────────
+ input:
+     {
+     "base_form": "lawsuit",
+     "meaning_fa": "طرح دعوی در دادگاه, دادخواهی",
+     "sentence_en": "They filed a lawsuit Monday.",
+     "example_meaning_fa": "آن‌ها روز دوشنبه طرح دعوی کردند.",
+     "mixed_sentence": "They filed a طرح دعوی Monday."
+   }
+ output:
+   {
+     "mixed_sentence": "They filed a طرح دعوی Monday."
+   }
+ ──────────────────
+  
+ -------------------------------------------
+  Your data:
+ =======>
+
+ /** 
+* Paste one or more documents here
+*/
+{
+  "base_form": "solicit",
+  "meaning_fa": "تقاضا کردن",
+  "sentence_en": "We solicit help from volunteers.",
+  "example_meaning_fa": "ما از داوطلبان تقاضای کمک می‌کنیم",
+
+}

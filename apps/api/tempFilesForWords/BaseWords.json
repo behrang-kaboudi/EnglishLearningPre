@@ -1,0 +1,920 @@
+[
+  {
+    "base_form": "lap",
+    "meanings_fa": ["روی ران پا", "روی پا"],
+    "sentence_en": "The cat slept on her lap.",
+    "concept_explained": "upper legs surface",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "گربه روی ران پای او خوابید.",
+    "phonetic_us": "læp"
+  },
+  {
+    "base_form": "hip",
+    "meanings_fa": ["مفصل ران", "کفل"],
+    "sentence_en": "He felt pain in his hip.",
+    "concept_explained": "body joint",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "او در مفصل رانش احساس درد کرد.",
+    "phonetic_us": "hɪp"
+  },
+  {
+    "base_form": "collarbone",
+    "meanings_fa": ["ترقوه"],
+    "sentence_en": "She fractured her collarbone yesterday.",
+    "concept_explained": "bone",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "او دیروز ترقوه‌اش را شکست.",
+    "phonetic_us": "kɑlɚboʊn"
+  },
+  {
+    "base_form": "jeopardize",
+    "meanings_fa": ["به خطر انداختن"],
+    "sentence_en": "Don’t jeopardize your health.",
+    "concept_explained": "risk endanger",
+    "pos": "verb",
+    "sentence_en_meaning_fa": "سلامتی‌ات را به خطر نینداز.",
+    "phonetic_us": "dʒɛpɚdaɪz"
+  },
+  {
+    "base_form": "responsibility",
+    "meanings_fa": ["مسئولیت", "وظیفه"],
+    "sentence_en": "This is your responsibility.",
+    "concept_explained": "duty obligation",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "این مسئولیت تو است.",
+    "phonetic_us": "rɪspɑnsəbɪləti"
+  },
+  {
+    "base_form": "exceed",
+    "meanings_fa": ["فراتر رفتن (از)", "بیشتر شدن (از)"],
+    "sentence_en": "The price may exceed expectations.",
+    "concept_explained": "go beyond",
+    "pos": "verb",
+    "sentence_en_meaning_fa": "ممکن است قیمت از انتظارات فراتر برود.",
+    "phonetic_us": "ɪksid"
+  },
+  {
+    "base_form": "infant",
+    "meanings_fa": ["نوزاد"],
+    "sentence_en": "The infant slept peacefully.",
+    "concept_explained": "baby",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "نوزاد آرام خوابید.",
+    "phonetic_us": "ɪnfənt"
+  },
+  {
+    "base_form": "strap",
+    "meanings_fa": ["باندپیچی کردن"],
+    "sentence_en": "They strapped his injured arm.",
+    "concept_explained": "wrap with band",
+    "pos": "verb",
+    "sentence_en_meaning_fa": "آن‌ها بازوی آسیب‌دیدهٔ او را باندپیچی کردند.",
+    "phonetic_us": "stræp"
+  },
+  {
+    "base_form": "inflate",
+    "meanings_fa": ["باد کردن", "پر کردن (از هوا یا گاز)"],
+    "sentence_en": "Please inflate the balloon.",
+    "concept_explained": "fill with air",
+    "pos": "verb",
+    "sentence_en_meaning_fa": "لطفاً بادکنک را باد کن.",
+    "phonetic_us": "ɪnfleɪt"
+  },
+  {
+    "base_form": "toddler",
+    "meanings_fa": ["کودک نو پا", "کودک تازه راه افتاده"],
+    "sentence_en": "The toddler played outside.",
+    "concept_explained": "young child",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "کودک نوپا بیرون بازی کرد.",
+    "phonetic_us": "tɑdlɚ"
+  },
+  {
+    "base_form": "ancestry",
+    "meanings_fa": ["تبار", "دودمان"],
+    "sentence_en": "She explored her ancestry.",
+    "concept_explained": "family origins",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "او تبار خود را بررسی کرد.",
+    "phonetic_us": "ænsɛstri"
+  },
+  {
+    "base_form": "ethnic",
+    "meanings_fa": ["قومی", "نژادی"],
+    "sentence_en": "They discussed ethnic diversity.",
+    "concept_explained": "cultural group identity",
+    "pos": "adjective",
+    "sentence_en_meaning_fa": "آن‌ها دربارهٔ تنوع قومی صحبت کردند.",
+    "phonetic_us": "ɛθnɪk"
+  },
+  {
+    "base_form": "breastfeeding",
+    "meanings_fa": ["شیردهی (به نوزاد)"],
+    "sentence_en": "Breastfeeding benefits infants.",
+    "concept_explained": "nursing baby",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "شیردهی برای نوزادان مفید است.",
+    "phonetic_us": "brɛstfidiŋ"
+  },
+  {
+    "base_form": "broker",
+    "meanings_fa": ["دلال", "کارگزار"],
+    "sentence_en": "The broker arranged the deal.",
+    "concept_explained": "financial agent",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "دلال معامله را ترتیب داد.",
+    "phonetic_us": "broʊkɚ"
+  },
+  {
+    "base_form": "guidelines",
+    "meanings_fa": ["دستورالعمل‌ها", "رهنمودها"],
+    "sentence_en": "Follow the safety guidelines.",
+    "concept_explained": "rules instructions",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "دستورالعمل‌های ایمنی را دنبال کن.",
+    "phonetic_us": "ɡaɪdlaɪnz"
+  },
+  {
+    "base_form": "hookah",
+    "meanings_fa": ["قلیان"],
+    "sentence_en": "They shared a hookah at night.",
+    "concept_explained": "smoking device",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "آن‌ها شب یک قلیان را با هم استفاده کردند.",
+    "phonetic_us": "hʊkə"
+  },
+  {
+    "base_form": "solicit",
+    "meanings_fa": ["تقاضا کردن", "درخواست کردن"],
+    "sentence_en": "They solicited public support.",
+    "concept_explained": "request",
+    "pos": "verb",
+    "sentence_en_meaning_fa": "آن‌ها حمایت عمومی را تقاضا کردند.",
+    "phonetic_us": "səlɪsɪt"
+  },
+  {
+    "base_form": "agreement",
+    "meanings_fa": ["توافق‌نامه", "قرارداد"],
+    "sentence_en": "They signed an agreement today.",
+    "concept_explained": "formal contract",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "آن‌ها امروز یک توافق‌نامه امضا کردند.",
+    "phonetic_us": "əɡrimənt"
+  },
+  {
+    "base_form": "issue",
+    "meanings_fa": ["صادر کردن"],
+    "sentence_en": "They issued a new permit.",
+    "concept_explained": "official release",
+    "pos": "verb",
+    "sentence_en_meaning_fa": "آن‌ها یک مجوز جدید صادر کردند.",
+    "phonetic_us": "ɪʃu"
+  },
+  {
+    "base_form": "abstract",
+    "meanings_fa": ["چکیده", "خلاصه"],
+    "sentence_en": "She read the abstract quickly.",
+    "concept_explained": "summary",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "او چکیده را سریع خواند.",
+    "phonetic_us": "æbstrækt"
+  },
+  {
+    "base_form": "revoke",
+    "meanings_fa": ["باطل کردن", "لغو کردن"],
+    "sentence_en": "They revoked his license.",
+    "concept_explained": "cancel officially",
+    "pos": "verb",
+    "sentence_en_meaning_fa": "آن‌ها مجوز او را باطل کردند.",
+    "phonetic_us": "rɪvoʊk"
+  },
+  {
+    "base_form": "suspend",
+    "meanings_fa": ["(موقتاً) اخراج کردن", "به‌حالت تعلیق درآوردن"],
+    "sentence_en": "They suspended the employee.",
+    "concept_explained": "temporary removal",
+    "pos": "verb",
+    "sentence_en_meaning_fa": "آن‌ها کارمند را موقتاً اخراج کردند.",
+    "phonetic_us": "səspɛnd"
+  },
+  {
+    "base_form": "exterior",
+    "meanings_fa": ["(نمای) بیرون", "ظاهر"],
+    "sentence_en": "The exterior looked modern.",
+    "concept_explained": "outer surface",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "نمای بیرون مدرن به نظر می‌رسید.",
+    "phonetic_us": "ɪkstɪriɚ"
+  },
+  {
+    "base_form": "interior",
+    "meanings_fa": ["داخل", "درون"],
+    "sentence_en": "The interior felt spacious.",
+    "concept_explained": "inside area",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "داخل فضا بزرگ احساس می‌شد.",
+    "phonetic_us": "ɪntɪriɚ"
+  },
+  {
+    "base_form": "tariff",
+    "meanings_fa": ["تعرفه"],
+    "sentence_en": "The tariff increased last year.",
+    "concept_explained": "tax rate",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "تعرفه سال گذشته افزایش یافت.",
+    "phonetic_us": "tærɪf"
+  },
+  {
+    "base_form": "corresponding",
+    "meanings_fa": ["مربوط", "متناظر"],
+    "sentence_en": "Find the corresponding number.",
+    "concept_explained": "matching relation",
+    "pos": "adjective",
+    "sentence_en_meaning_fa": "عدد متناظر را پیدا کن.",
+    "phonetic_us": "kɔrəspɑndɪŋ"
+  },
+  {
+    "base_form": "rear",
+    "meanings_fa": ["پشتی", "عقب"],
+    "sentence_en": "The rear door is locked.",
+    "concept_explained": "back side",
+    "pos": "adjective",
+    "sentence_en_meaning_fa": "درِ پشتی قفل است.",
+    "phonetic_us": "rɪr"
+  },
+  {
+    "base_form": "disturbance",
+    "meanings_fa": ["مزاحمت", "ناآرامی"],
+    "sentence_en": "The disturbance woke everyone.",
+    "concept_explained": "interruption noise",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "مزاحمت همه را بیدار کرد.",
+    "phonetic_us": "dɪstɝbəns"
+  },
+  {
+    "base_form": "sufficiently",
+    "meanings_fa": ["به قدر کافی"],
+    "sentence_en": "He trained sufficiently for success.",
+    "concept_explained": "enough degree",
+    "pos": "adverb",
+    "sentence_en_meaning_fa": "او به قدر کافی برای موفقیت تمرین کرد.",
+    "phonetic_us": "səfɪʃəntli"
+  },
+  {
+    "base_form": "upon",
+    "meanings_fa": ["به محض"],
+    "sentence_en": "Upon arrival, call me.",
+    "concept_explained": "immediate action",
+    "pos": "preposition",
+    "sentence_en_meaning_fa": "به محض رسیدن، به من زنگ بزن.",
+    "phonetic_us": "əpɑn"
+  },
+  {
+    "base_form": "parcel",
+    "meanings_fa": ["بسته"],
+    "sentence_en": "The parcel arrived today.",
+    "concept_explained": "package",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "بسته امروز رسید.",
+    "phonetic_us": "pɑrsəl"
+  },
+  {
+    "base_form": "overcrowding",
+    "meanings_fa": ["ازدحام (بیش از حد)"],
+    "sentence_en": "Overcrowding caused delays.",
+    "concept_explained": "excess crowd",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "ازدحام بیش از حد باعث تأخیر شد.",
+    "phonetic_us": "oʊvɚkraʊdɪŋ"
+  },
+  {
+    "base_form": "taxicab stands",
+    "meanings_fa": ["ایستگاه تاکسی"],
+    "sentence_en": "They waited at the taxicab stands.",
+    "concept_explained": "taxi station",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "آن‌ها در ایستگاه تاکسی منتظر ماندند.",
+    "phonetic_us": "tæksikæb stændz"
+  },
+  {
+    "base_form": "authorized",
+    "meanings_fa": ["مجاز", "معتبر"],
+    "sentence_en": "Only authorized staff entered.",
+    "concept_explained": "approved permission",
+    "pos": "adjective",
+    "sentence_en_meaning_fa": "فقط کارکنان مجاز وارد شدند.",
+    "phonetic_us": "ɔθɚaɪzd"
+  },
+  {
+    "base_form": "owe",
+    "meanings_fa": ["بدهکار بودن", "مدیون بودن"],
+    "sentence_en": "I owe him some money.",
+    "concept_explained": "debt obligation",
+    "pos": "verb",
+    "sentence_en_meaning_fa": "من به او مقداری پول بدهکارم.",
+    "phonetic_us": "oʊ"
+  },
+  {
+    "base_form": "disclose",
+    "meanings_fa": ["فاش کردن", "آشکار کردن"],
+    "sentence_en": "They disclosed the report.",
+    "concept_explained": "reveal",
+    "pos": "verb",
+    "sentence_en_meaning_fa": "آن‌ها گزارش را فاش کردند.",
+    "phonetic_us": "dɪskloʊz"
+  },
+  {
+    "base_form": "unduly",
+    "meanings_fa": ["بیش از حد"],
+    "sentence_en": "He was unduly worried.",
+    "concept_explained": "excessively",
+    "pos": "adverb",
+    "sentence_en_meaning_fa": "او بیش از حد نگران بود.",
+    "phonetic_us": "ʌnduli"
+  },
+  {
+    "base_form": "obnoxious",
+    "meanings_fa": ["نفرت‌انگیز", "منزجرکننده"],
+    "sentence_en": "His behavior was obnoxious.",
+    "concept_explained": "extremely unpleasant",
+    "pos": "adjective",
+    "sentence_en_meaning_fa": "رفتارش نفرت‌انگیز بود.",
+    "phonetic_us": "ɑbnɑkʃəs"
+  },
+  {
+    "base_form": "abusive",
+    "meanings_fa": ["توهین‌آمیز", "بی‌ادبانه"],
+    "sentence_en": "He used abusive language.",
+    "concept_explained": "insulting behavior",
+    "pos": "adjective",
+    "sentence_en_meaning_fa": "او از زبان توهین‌آمیز استفاده کرد.",
+    "phonetic_us": "əbjusɪv"
+  },
+  {
+    "base_form": "scold",
+    "meanings_fa": ["سرزنش کردن", "اوقات تلخی کردن"],
+    "sentence_en": "She scolded the child gently.",
+    "concept_explained": "reproach",
+    "pos": "verb",
+    "sentence_en_meaning_fa": "او کودک را با ملایمت سرزنش کرد.",
+    "phonetic_us": "skoʊld"
+  },
+  {
+    "base_form": "cite",
+    "meanings_fa": ["ذکر کردن", "استناد کردن"],
+    "sentence_en": "He cited several studies.",
+    "concept_explained": "reference",
+    "pos": "verb",
+    "sentence_en_meaning_fa": "او چندین مطالعه را ذکر کرد.",
+    "phonetic_us": "saɪt"
+  },
+  {
+    "base_form": "steep",
+    "meanings_fa": ["شدید"],
+    "sentence_en": "The price increase was steep.",
+    "concept_explained": "sharp rise",
+    "pos": "adjective",
+    "sentence_en_meaning_fa": "افزایش قیمت شدید بود.",
+    "phonetic_us": "stip"
+  },
+  {
+    "base_form": "conviction",
+    "meanings_fa": ["محکومیت", "مجرمیت"],
+    "sentence_en": "He has no prior conviction.",
+    "concept_explained": "legal guilt",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "او سابقهٔ محکومیت ندارد.",
+    "phonetic_us": "kənvɪkʃən"
+  },
+  {
+    "base_form": "publicity",
+    "meanings_fa": ["تبلیغات"],
+    "sentence_en": "The event gained publicity.",
+    "concept_explained": "public attention",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "این رویداد تبلیغات زیادی به‌دست آورد.",
+    "phonetic_us": "pəblɪsɪti"
+  },
+  {
+    "base_form": "define",
+    "meanings_fa": ["شرح دادن", "توصیف کردن"],
+    "sentence_en": "Please define the term clearly.",
+    "concept_explained": "explain meaning",
+    "pos": "verb",
+    "sentence_en_meaning_fa": "لطفاً این اصطلاح را واضح شرح بده.",
+    "phonetic_us": "dɪfaɪn"
+  },
+  {
+    "base_form": "creed",
+    "meanings_fa": ["اعتقاد", "عقیده"],
+    "sentence_en": "They shared the same creed.",
+    "concept_explained": "belief system",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "آن‌ها اعتقاد یکسانی داشتند.",
+    "phonetic_us": "krid"
+  },
+  {
+    "base_form": "marital",
+    "meanings_fa": ["زن و شوهری", "زناشویی"],
+    "sentence_en": "They sought marital counseling.",
+    "concept_explained": "related to marriage",
+    "pos": "adjective",
+    "sentence_en_meaning_fa": "آن‌ها به مشاورهٔ زناشویی مراجعه کردند.",
+    "phonetic_us": "mærɪtəl"
+  },
+  {
+    "base_form": "conjugal",
+    "meanings_fa": ["زناشویی", "ازدواجی"],
+    "sentence_en": "They discussed their conjugal duties.",
+    "concept_explained": "marriage-related",
+    "pos": "adjective",
+    "sentence_en_meaning_fa": "آن‌ها دربارهٔ وظایف زناشویی‌شان صحبت کردند.",
+    "phonetic_us": "kɑndʒəɡəl"
+  },
+  {
+    "base_form": "burden",
+    "meanings_fa": ["بار (مسئولیت)", "سنگینی"],
+    "sentence_en": "He carried the burden alone.",
+    "concept_explained": "responsibility weight",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "او بار مسئولیت را تنها به دوش کشید.",
+    "phonetic_us": "bɝdən"
+  },
+  {
+    "base_form": "withhold",
+    "meanings_fa": ["دریغ کردن", "مضایقه کردن"],
+    "sentence_en": "They withheld crucial information.",
+    "concept_explained": "refuse to give",
+    "pos": "verb",
+    "sentence_en_meaning_fa": "آن‌ها اطلاعات حیاتی را دریغ کردند.",
+    "phonetic_us": "wɪðhoʊld"
+  },
+  {
+    "base_form": "pardon",
+    "meanings_fa": ["عفو", "بخشش"],
+    "sentence_en": "He received a full pardon.",
+    "concept_explained": "official forgiveness",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "او عفو کامل دریافت کرد.",
+    "phonetic_us": "pɑrdən"
+  },
+  {
+    "base_form": "sexuality",
+    "meanings_fa": ["میل جنسی", "فعالیت جنسی"],
+    "sentence_en": "They studied human sexuality.",
+    "concept_explained": "sexual identity",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "آن‌ها میل جنسی انسان را مطالعه کردند.",
+    "phonetic_us": "sɛkʃuæləti"
+  },
+  {
+    "base_form": "bisexual",
+    "meanings_fa": ["دوجنس‌گرا"],
+    "sentence_en": "He identified as bisexual.",
+    "concept_explained": "attracted to both genders",
+    "pos": "adjective",
+    "sentence_en_meaning_fa": "او خود را دوجنس‌گرا معرفی کرد.",
+    "phonetic_us": "baɪsɛkʃuəl"
+  },
+  {
+    "base_form": "heterosexual",
+    "meanings_fa": ["دگرجنس‌گرا", "ناهمجنس‌خواه"],
+    "sentence_en": "She is heterosexual.",
+    "concept_explained": "attracted to opposite sex",
+    "pos": "adjective",
+    "sentence_en_meaning_fa": "او دگرجنس‌گرا است.",
+    "phonetic_us": "hɛtɚroʊsɛkʃuəl"
+  },
+  {
+    "base_form": "lawsuit",
+    "meanings_fa": ["طرح دعوی در دادگاه", "دادخواهی"],
+    "sentence_en": "They filed a lawsuit Monday.",
+    "concept_explained": "legal claim",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "آن‌ها روز دوشنبه طرح دعوی کردند.",
+    "phonetic_us": "lɔsut"
+  },
+  {
+    "base_form": "harassment",
+    "meanings_fa": ["تعرض", "اذیت"],
+    "sentence_en": "He reported workplace harassment.",
+    "concept_explained": "persistent abuse",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "او تعرض محل کار را گزارش داد.",
+    "phonetic_us": "hɝæsmənt"
+  },
+  {
+    "base_form": "vexatious",
+    "meanings_fa": ["آزاردهنده", "مزاحم"],
+    "sentence_en": "The complaints were vexatious.",
+    "concept_explained": "causing annoyance",
+    "pos": "adjective",
+    "sentence_en_meaning_fa": "شکایت‌ها آزاردهنده بودند.",
+    "phonetic_us": "vɛkseɪʃəs"
+  },
+  {
+    "base_form": "epithet",
+    "meanings_fa": ["لقب", "کنیه"],
+    "sentence_en": "He earned the epithet 'brave'.",
+    "concept_explained": "descriptive label",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "او لقب «شجاع» را به‌دست آورد.",
+    "phonetic_us": "ɛpəθɛt"
+  },
+  {
+    "base_form": "innuendo",
+    "meanings_fa": ["اشاره", "کنایه"],
+    "sentence_en": "The remark carried an innuendo.",
+    "concept_explained": "indirect suggestion",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "این گفته یک کنایه در خود داشت.",
+    "phonetic_us": "ɪnjuɛndoʊ"
+  },
+  {
+    "base_form": "graffiti",
+    "meanings_fa": ["دیوارنگاری", "گرافیتی"],
+    "sentence_en": "Graffiti covered the wall.",
+    "concept_explained": "street art markings",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "دیوارنگاری تمام دیوار را پوشانده بود.",
+    "phonetic_us": "ɡrəfiti"
+  },
+  {
+    "base_form": "creed",
+    "meanings_fa": ["اعتقاد", "عقیده"],
+    "sentence_en": "They shared the same creed.",
+    "concept_explained": "belief system",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "آن‌ها اعتقاد یکسانی داشتند.",
+    "phonetic_us": "krid"
+  },
+  {
+    "base_form": "marital",
+    "meanings_fa": ["زن و شوهری", "زناشویی"],
+    "sentence_en": "They sought marital counseling.",
+    "concept_explained": "related to marriage",
+    "pos": "adjective",
+    "sentence_en_meaning_fa": "آن‌ها به مشاورهٔ زناشویی مراجعه کردند.",
+    "phonetic_us": "mærɪtəl"
+  },
+  {
+    "base_form": "conjugal",
+    "meanings_fa": ["زناشویی", "ازدواجی"],
+    "sentence_en": "They discussed their conjugal duties.",
+    "concept_explained": "marriage-related",
+    "pos": "adjective",
+    "sentence_en_meaning_fa": "آن‌ها دربارهٔ وظایف زناشویی‌شان صحبت کردند.",
+    "phonetic_us": "kɑndʒəɡəl"
+  },
+  {
+    "base_form": "burden",
+    "meanings_fa": ["بار (مسئولیت)", "سنگینی"],
+    "sentence_en": "He carried the burden alone.",
+    "concept_explained": "responsibility weight",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "او بار مسئولیت را تنها به دوش کشید.",
+    "phonetic_us": "bɝdən"
+  },
+  {
+    "base_form": "withhold",
+    "meanings_fa": ["دریغ کردن", "مضایقه کردن"],
+    "sentence_en": "They withheld crucial information.",
+    "concept_explained": "refuse to give",
+    "pos": "verb",
+    "sentence_en_meaning_fa": "آن‌ها اطلاعات حیاتی را دریغ کردند.",
+    "phonetic_us": "wɪðhoʊld"
+  },
+  {
+    "base_form": "pardon",
+    "meanings_fa": ["عفو", "بخشش"],
+    "sentence_en": "He received a full pardon.",
+    "concept_explained": "official forgiveness",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "او عفو کامل دریافت کرد.",
+    "phonetic_us": "pɑrdən"
+  },
+  {
+    "base_form": "sexuality",
+    "meanings_fa": ["میل جنسی", "فعالیت جنسی"],
+    "sentence_en": "They studied human sexuality.",
+    "concept_explained": "sexual identity",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "آن‌ها میل جنسی انسان را مطالعه کردند.",
+    "phonetic_us": "sɛkʃuæləti"
+  },
+  {
+    "base_form": "bisexual",
+    "meanings_fa": ["دوجنس‌گرا"],
+    "sentence_en": "He identified as bisexual.",
+    "concept_explained": "attracted to both genders",
+    "pos": "adjective",
+    "sentence_en_meaning_fa": "او خود را دوجنس‌گرا معرفی کرد.",
+    "phonetic_us": "baɪsɛkʃuəl"
+  },
+  {
+    "base_form": "heterosexual",
+    "meanings_fa": ["دگرجنس‌گرا", "ناهمجنس‌خواه"],
+    "sentence_en": "She is heterosexual.",
+    "concept_explained": "attracted to opposite sex",
+    "pos": "adjective",
+    "sentence_en_meaning_fa": "او دگرجنس‌گرا است.",
+    "phonetic_us": "hɛtɚroʊsɛkʃuəl"
+  },
+  {
+    "base_form": "lawsuit",
+    "meanings_fa": ["طرح دعوی در دادگاه", "دادخواهی"],
+    "sentence_en": "They filed a lawsuit Monday.",
+    "concept_explained": "legal claim",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "آن‌ها روز دوشنبه طرح دعوی کردند.",
+    "phonetic_us": "lɔsut"
+  },
+  {
+    "base_form": "harassment",
+    "meanings_fa": ["تعرض", "اذیت"],
+    "sentence_en": "He reported workplace harassment.",
+    "concept_explained": "persistent abuse",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "او تعرض محل کار را گزارش داد.",
+    "phonetic_us": "hɝæsmənt"
+  },
+  {
+    "base_form": "vexatious",
+    "meanings_fa": ["آزاردهنده", "مزاحم"],
+    "sentence_en": "The complaints were vexatious.",
+    "concept_explained": "causing annoyance",
+    "pos": "adjective",
+    "sentence_en_meaning_fa": "شکایت‌ها آزاردهنده بودند.",
+    "phonetic_us": "vɛkseɪʃəs"
+  },
+  {
+    "base_form": "epithet",
+    "meanings_fa": ["لقب", "کنیه"],
+    "sentence_en": "He earned the epithet 'brave'.",
+    "concept_explained": "descriptive label",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "او لقب «شجاع» را به‌دست آورد.",
+    "phonetic_us": "ɛpəθɛt"
+  },
+  {
+    "base_form": "innuendo",
+    "meanings_fa": ["اشاره", "کنایه"],
+    "sentence_en": "The remark carried an innuendo.",
+    "concept_explained": "indirect suggestion",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "این گفته یک کنایه در خود داشت.",
+    "phonetic_us": "ɪnjuɛndoʊ"
+  },
+  {
+    "base_form": "graffiti",
+    "meanings_fa": ["دیوارنگاری", "گرافیتی"],
+    "sentence_en": "Graffiti covered the wall.",
+    "concept_explained": "street art markings",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "دیوارنگاری تمام دیوار را پوشانده بود.",
+    "phonetic_us": "ɡrəfiti"
+  },
+  {
+    "base_form": "single out",
+    "meanings_fa": ["برگزیدن", "انتخاب کردن"],
+    "sentence_en": "They singled out one student.",
+    "concept_explained": "select specifically",
+    "pos": "phrasal verb",
+    "sentence_en_meaning_fa": "آن‌ها یک دانش‌آموز را برگزیدند.",
+    "phonetic_us": "sɪŋɡəl aʊt"
+  },
+  {
+    "base_form": "humiliating",
+    "meanings_fa": ["تحقیرآمیز", "خفت‌بار"],
+    "sentence_en": "It was a humiliating moment.",
+    "concept_explained": "causing shame",
+    "pos": "adjective",
+    "sentence_en_meaning_fa": "آن یک لحظهٔ تحقیرآمیز بود.",
+    "phonetic_us": "hjuːmɪliˌeɪtɪŋ"
+  },
+  {
+    "base_form": "demeaning",
+    "meanings_fa": ["تحقیرآمیز", "کوچک‌کننده"],
+    "sentence_en": "His words were demeaning.",
+    "concept_explained": "lowering dignity",
+    "pos": "adjective",
+    "sentence_en_meaning_fa": "حرف‌هایش تحقیرآمیز بود.",
+    "phonetic_us": "dɪˈmiːnɪŋ"
+  },
+  {
+    "base_form": "tease",
+    "meanings_fa": ["دست انداختن", "اذیت کردن"],
+    "sentence_en": "They teased the boy playfully.",
+    "concept_explained": "mock gently",
+    "pos": "verb",
+    "sentence_en_meaning_fa": "آن‌ها پسر را به‌صورت بازیگوشانه دست انداختند.",
+    "phonetic_us": "tiz"
+  },
+  {
+    "base_form": "comment",
+    "meanings_fa": ["نظر دادن", "اظهار نظر کردن"],
+    "sentence_en": "Please comment briefly.",
+    "concept_explained": "state an opinion",
+    "pos": "verb",
+    "sentence_en_meaning_fa": "لطفاً به‌طور مختصر نظر بده.",
+    "phonetic_us": "kɑmɛnt"
+  },
+  {
+    "base_form": "ridicule",
+    "meanings_fa": ["مسخره کردن", "مورد تمسخر قرار دادن"],
+    "sentence_en": "They ridiculed his idea.",
+    "concept_explained": "mock severely",
+    "pos": "verb",
+    "sentence_en_meaning_fa": "آن‌ها ایدهٔ او را مسخره کردند.",
+    "phonetic_us": "rɪdɪkjuːl"
+  },
+  {
+    "base_form": "criticize",
+    "meanings_fa": ["انتقاد کردن", "نکوهش کردن"],
+    "sentence_en": "She criticized the plan.",
+    "concept_explained": "evaluate negatively",
+    "pos": "verb",
+    "sentence_en_meaning_fa": "او از طرح انتقاد کرد.",
+    "phonetic_us": "krɪtɪsaɪz"
+  },
+  {
+    "base_form": "garb",
+    "meanings_fa": ["لباس", "جامه"],
+    "sentence_en": "He wore traditional garb.",
+    "concept_explained": "clothing",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "او لباس سنتی بر تن داشت.",
+    "phonetic_us": "ɡɑrb"
+  },
+  {
+    "base_form": "colleague",
+    "meanings_fa": ["همکار"],
+    "sentence_en": "She met her colleague today.",
+    "concept_explained": "work partner",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "او امروز با همکارش ملاقات کرد.",
+    "phonetic_us": "kɑlig"
+  },
+  {
+    "base_form": "lewd",
+    "meanings_fa": ["هرزه", "مبتذل"],
+    "sentence_en": "He made a lewd remark.",
+    "concept_explained": "sexual indecency",
+    "pos": "adjective",
+    "sentence_en_meaning_fa": "او یک اظهارنظر هرزه انجام داد.",
+    "phonetic_us": "lud"
+  },
+  {
+    "base_form": "impediment",
+    "meanings_fa": ["اختلال گفتاری"],
+    "sentence_en": "He has a speech impediment.",
+    "concept_explained": "speech difficulty",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "او اختلال گفتاری دارد.",
+    "phonetic_us": "ɪmpɛdəmənt"
+  },
+  {
+    "base_form": "innocuous",
+    "meanings_fa": ["بی‌خطر", "بی‌آزار"],
+    "sentence_en": "The comment was innocuous.",
+    "concept_explained": "harmless",
+    "pos": "adjective",
+    "sentence_en_meaning_fa": "آن اظهار نظر بی‌خطر بود.",
+    "phonetic_us": "ɪˈnɑkjuəs"
+  },
+  {
+    "base_form": "detrimental",
+    "meanings_fa": ["مضر", "زیان‌آور"],
+    "sentence_en": "Smoking is detrimental to health.",
+    "concept_explained": "harmful",
+    "pos": "adjective",
+    "sentence_en_meaning_fa": "سیگار کشیدن برای سلامت مضر است.",
+    "phonetic_us": "dɛtrɪmɛntəl"
+  },
+  {
+    "base_form": "outperform",
+    "meanings_fa": ["عملکرد بهتر داشتن", "بهتر عمل کردن"],
+    "sentence_en": "The team outperformed expectations.",
+    "concept_explained": "perform better",
+    "pos": "verb",
+    "sentence_en_meaning_fa": "تیم بهتر از انتظارات عمل کرد.",
+    "phonetic_us": "aʊtpɚfɔrm"
+  },
+  {
+    "base_form": "illustrate",
+    "meanings_fa": ["نشان دادن", "نمایش دادن"],
+    "sentence_en": "This chart illustrates progress.",
+    "concept_explained": "show visually",
+    "pos": "verb",
+    "sentence_en_meaning_fa": "این نمودار پیشرفت را نشان می‌دهد.",
+    "phonetic_us": "ɪləstreɪt"
+  },
+  {
+    "base_form": "mutual",
+    "meanings_fa": ["متقابل", "دو جانبه"],
+    "sentence_en": "They felt mutual respect.",
+    "concept_explained": "shared between two sides",
+    "pos": "adjective",
+    "sentence_en_meaning_fa": "آن‌ها احترام متقابلی احساس کردند.",
+    "phonetic_us": "mjutʃuəl"
+  },
+  {
+    "base_form": "unwelcome",
+    "meanings_fa": ["ناخواسته", "ناخوشایند"],
+    "sentence_en": "His comment was unwelcome.",
+    "concept_explained": "not desired",
+    "pos": "adjective",
+    "sentence_en_meaning_fa": "اظهارنظر او ناخوشایند بود.",
+    "phonetic_us": "ʌnwɛlkəm"
+  },
+  {
+    "base_form": "address",
+    "meanings_fa": ["رسیدگی کردن", "پرداختن"],
+    "sentence_en": "We must address the problem.",
+    "concept_explained": "deal with",
+    "pos": "verb",
+    "sentence_en_meaning_fa": "باید به مشکل رسیدگی کنیم.",
+    "phonetic_us": "ədrɛs"
+  },
+  {
+    "base_form": "utter",
+    "meanings_fa": ["به زبان آوردن"],
+    "sentence_en": "He uttered a single word.",
+    "concept_explained": "speak aloud",
+    "pos": "verb",
+    "sentence_en_meaning_fa": "او یک کلمه به زبان آورد.",
+    "phonetic_us": "ʌtɚ"
+  },
+  {
+    "base_form": "racial",
+    "meanings_fa": ["نژادی"],
+    "sentence_en": "They condemned racial bias.",
+    "concept_explained": "related to race",
+    "pos": "adjective",
+    "sentence_en_meaning_fa": "آن‌ها تعصب نژادی را محکوم کردند.",
+    "phonetic_us": "reɪʃəl"
+  },
+  {
+    "base_form": "slur",
+    "meanings_fa": ["عبارت توهین‌آمیز", "واژه تحقیرآمیز"],
+    "sentence_en": "He used a racial slur.",
+    "concept_explained": "insulting remark",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "او یک واژهٔ تحقیرآمیز نژادی به‌کار برد.",
+    "phonetic_us": "slɝ"
+  },
+  {
+    "base_form": "municipal",
+    "meanings_fa": ["شهری", "وابسته به شهرداری"],
+    "sentence_en": "They improved municipal services.",
+    "concept_explained": "city-related",
+    "pos": "adjective",
+    "sentence_en_meaning_fa": "آن‌ها خدمات شهری را بهبود دادند.",
+    "phonetic_us": "mjunɪsɪpəl"
+  },
+  {
+    "base_form": "excel",
+    "meanings_fa": ["(در کاری) عملکرد بسیار خوبی داشتن", "برتری یافتن"],
+    "sentence_en": "She excels in mathematics.",
+    "concept_explained": "perform exceptionally well",
+    "pos": "verb",
+    "sentence_en_meaning_fa": "او در ریاضیات عملکرد بسیار خوبی دارد.",
+    "phonetic_us": "ɪksɛl"
+  },
+  {
+    "base_form": "official",
+    "meanings_fa": ["مقام رسمی", "مأمور رسمی"],
+    "sentence_en": "The official approved it.",
+    "concept_explained": "authorized person",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "مقام رسمی آن را تأیید کرد.",
+    "phonetic_us": "əfɪʃəl"
+  },
+  {
+    "base_form": "compliance",
+    "meanings_fa": ["موافقت", "پذیرش"],
+    "sentence_en": "They ensured full compliance.",
+    "concept_explained": "following rules",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "آن‌ها پذیرش کامل قوانین را تضمین کردند.",
+    "phonetic_us": "kəmplaɪəns"
+  },
+  {
+    "base_form": "noteworthy",
+    "meanings_fa": ["قابل توجه", "چشمگیر"],
+    "sentence_en": "The results were noteworthy.",
+    "concept_explained": "significant",
+    "pos": "adjective",
+    "sentence_en_meaning_fa": "نتایج قابل توجه بودند.",
+    "phonetic_us": "noʊtwɝði"
+  },
+  {
+    "base_form": "exemption",
+    "meanings_fa": ["معافیت", "مصونیت"],
+    "sentence_en": "She received a tax exemption.",
+    "concept_explained": "special exclusion",
+    "pos": "noun",
+    "sentence_en_meaning_fa": "او معافیت مالیاتی دریافت کرد.",
+    "phonetic_us": "ɪɡzɛmpʃən"
+  }
+]

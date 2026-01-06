@@ -1,0 +1,522 @@
+[
+  {
+    "_id": "6920d92a23baaba296629834",
+    "base_form": "suspend",
+    "meaning_fa": "(موقتاً) اخراج کردن, به‌حالت تعلیق درآوردن",
+    "sentence_en": "They suspended the employee.",
+    "example_meaning_fa": "آن‌ها کارمند را موقتاً اخراج کردند.",
+    "mixed_sentence": "They موقتاً اخراج کردند the employee."
+  },
+  {
+    "_id": "6920d92a23baaba296629837",
+    "base_form": "exterior",
+    "meaning_fa": "(نمای) بیرون, ظاهر",
+    "sentence_en": "The exterior looked modern.",
+    "example_meaning_fa": "نمای بیرون مدرن به نظر می‌رسید.",
+    "mixed_sentence": "The نمای بیرون looked modern."
+  },
+  {
+    "_id": "6920d92a23baaba29662983a",
+    "base_form": "interior",
+    "meaning_fa": "داخل, درون",
+    "sentence_en": "The interior felt spacious.",
+    "example_meaning_fa": "داخل فضا بزرگ احساس می‌شد.",
+    "mixed_sentence": "The داخل felt spacious."
+  },
+  {
+    "_id": "6920d92a23baaba29662983d",
+    "base_form": "tariff",
+    "meaning_fa": "تعرفه",
+    "sentence_en": "The tariff increased last year.",
+    "example_meaning_fa": "تعرفه سال گذشته افزایش یافت.",
+    "mixed_sentence": "The تعرفه increased last year."
+  },
+  {
+    "_id": "6920d92a23baaba296629840",
+    "base_form": "corresponding",
+    "meaning_fa": "مربوط, متناظر",
+    "sentence_en": "Find the corresponding number.",
+    "example_meaning_fa": "عدد متناظر را پیدا کن.",
+    "mixed_sentence": "Find the متناظر number."
+  },
+  {
+    "_id": "6920d92a23baaba296629843",
+    "base_form": "rear",
+    "meaning_fa": "پشتی, عقب",
+    "sentence_en": "The rear door is locked.",
+    "example_meaning_fa": "درِ پشتی قفل است.",
+    "mixed_sentence": "The پشتی door is locked."
+  },
+  {
+    "_id": "6920d92a23baaba296629846",
+    "base_form": "disturbance",
+    "meaning_fa": "مزاحمت, ناآرامی",
+    "sentence_en": "The disturbance woke everyone.",
+    "example_meaning_fa": "مزاحمت همه را بیدار کرد.",
+    "mixed_sentence": "The مزاحمت woke everyone."
+  },
+  {
+    "_id": "6920d92a23baaba296629849",
+    "base_form": "sufficiently",
+    "meaning_fa": "به قدر کافی",
+    "sentence_en": "He trained sufficiently for success.",
+    "example_meaning_fa": "او به قدر کافی برای موفقیت تمرین کرد.",
+    "mixed_sentence": "He trained به قدر کافی for success."
+  },
+  {
+    "_id": "6920d92a23baaba29662984c",
+    "base_form": "upon",
+    "meaning_fa": "به محض",
+    "sentence_en": "Upon arrival, call me.",
+    "example_meaning_fa": "به محض رسیدن، به من زنگ بزن.",
+    "mixed_sentence": "به محض arrival, call me."
+  },
+  {
+    "_id": "6920d92a23baaba29662984f",
+    "base_form": "parcel",
+    "meaning_fa": "بسته",
+    "sentence_en": "The parcel arrived today.",
+    "example_meaning_fa": "بسته امروز رسید.",
+    "mixed_sentence": "The بسته arrived today."
+  },
+  {
+    "_id": "6920d92a23baaba296629852",
+    "base_form": "overcrowding",
+    "meaning_fa": "ازدحام (بیش از حد)",
+    "sentence_en": "Overcrowding caused delays.",
+    "example_meaning_fa": "ازدحام بیش از حد باعث تأخیر شد.",
+    "mixed_sentence": "ازدحام بیش از حد caused delays."
+  },
+  {
+    "_id": "6920d92a23baaba296629855",
+    "base_form": "taxicab stands",
+    "meaning_fa": "ایستگاه تاکسی",
+    "sentence_en": "They waited at the taxicab stands.",
+    "example_meaning_fa": "آن‌ها در ایستگاه تاکسی منتظر ماندند.",
+    "mixed_sentence": "They waited at the ایستگاه تاکسی."
+  },
+  {
+    "_id": "6920d9c3f226d27c494b14d0",
+    "base_form": "authorized",
+    "meaning_fa": "مجاز, معتبر",
+    "sentence_en": "Only authorized staff entered.",
+    "example_meaning_fa": "فقط کارکنان مجاز وارد شدند.",
+    "mixed_sentence": "Only مجاز staff entered."
+  },
+  {
+    "_id": "6920dd6ce1da059138e098a0",
+    "base_form": "owe",
+    "meaning_fa": "بدهکار بودن, مدیون بودن",
+    "sentence_en": "I owe him some money.",
+    "example_meaning_fa": "من به او مقداری پول بدهکارم.",
+    "mixed_sentence": "I بدهکارم him some money."
+  },
+  {
+    "_id": "6920dd6ce1da059138e098a3",
+    "base_form": "disclose",
+    "meaning_fa": "فاش کردن, آشکار کردن",
+    "sentence_en": "They disclosed the report.",
+    "example_meaning_fa": "آن‌ها گزارش را فاش کردند.",
+    "mixed_sentence": "They فاش کردند the report."
+  },
+  {
+    "_id": "6920dd6ce1da059138e098a6",
+    "base_form": "unduly",
+    "meaning_fa": "بیش از حد",
+    "sentence_en": "He was unduly worried.",
+    "example_meaning_fa": "او بیش از حد نگران بود.",
+    "mixed_sentence": "He was بیش از حد worried."
+  },
+  {
+    "_id": "6920dd6ce1da059138e098a9",
+    "base_form": "obnoxious",
+    "meaning_fa": "نفرت‌انگیز, منزجرکننده",
+    "sentence_en": "His behavior was obnoxious.",
+    "example_meaning_fa": "رفتارش نفرت‌انگیز بود.",
+    "mixed_sentence": "His behavior was نفرت‌انگیز."
+  },
+  {
+    "_id": "6920dd6ce1da059138e098ac",
+    "base_form": "abusive",
+    "meaning_fa": "توهین‌آمیز, بی‌ادبانه",
+    "sentence_en": "He used abusive language.",
+    "example_meaning_fa": "او از زبان توهین‌آمیز استفاده کرد.",
+    "mixed_sentence": "He used توهین‌آمیز language."
+  },
+  {
+    "_id": "6920dd6ce1da059138e098af",
+    "base_form": "scold",
+    "meaning_fa": "سرزنش کردن, اوقات تلخی کردن",
+    "sentence_en": "She scolded the child gently.",
+    "example_meaning_fa": "او کودک را با ملایمت سرزنش کرد.",
+    "mixed_sentence": "She سرزنش کرد the child gently."
+  },
+  {
+    "_id": "6920dd6ce1da059138e098b2",
+    "base_form": "cite",
+    "meaning_fa": "ذکر کردن, استناد کردن",
+    "sentence_en": "He cited several studies.",
+    "example_meaning_fa": "او چندین مطالعه را ذکر کرد.",
+    "mixed_sentence": "He ذکر کرد several studies."
+  },
+  {
+    "_id": "6920dd6ce1da059138e098b5",
+    "base_form": "steep",
+    "meaning_fa": "شدید",
+    "sentence_en": "The price increase was steep.",
+    "example_meaning_fa": "افزایش قیمت شدید بود.",
+    "mixed_sentence": "The price increase was شدید."
+  },
+  {
+    "_id": "6920dd6ce1da059138e098b8",
+    "base_form": "conviction",
+    "meaning_fa": "محکومیت, مجرمیت",
+    "sentence_en": "He has no prior conviction.",
+    "example_meaning_fa": "او سابقهٔ محکومیت ندارد.",
+    "mixed_sentence": "He has no prior محکومیت."
+  },
+  {
+    "_id": "6920dd6ce1da059138e098bb",
+    "base_form": "publicity",
+    "meaning_fa": "تبلیغات",
+    "sentence_en": "The event gained publicity.",
+    "example_meaning_fa": "این رویداد تبلیغات زیادی به‌دست آورد.",
+    "mixed_sentence": "The event gained تبلیغات."
+  },
+  {
+    "_id": "6920dd6ce1da059138e098be",
+    "base_form": "creed",
+    "meaning_fa": "اعتقاد, عقیده",
+    "sentence_en": "They shared the same creed.",
+    "example_meaning_fa": "آن‌ها اعتقاد یکسانی داشتند.",
+    "mixed_sentence": "They shared the same اعتقاد."
+  },
+  {
+    "_id": "6920dd6ce1da059138e098c1",
+    "base_form": "marital",
+    "meaning_fa": "زن و شوهری, زناشویی",
+    "sentence_en": "They sought marital counseling.",
+    "example_meaning_fa": "آن‌ها به مشاورهٔ زناشویی مراجعه کردند.",
+    "mixed_sentence": "They sought زناشویی counseling."
+  },
+  {
+    "_id": "6920dd6ce1da059138e098c4",
+    "base_form": "conjugal",
+    "meaning_fa": "زناشویی, ازدواجی",
+    "sentence_en": "They discussed their conjugal duties.",
+    "example_meaning_fa": "آن‌ها دربارهٔ وظایف زناشویی‌شان صحبت کردند.",
+    "mixed_sentence": "They discussed their زناشویی duties."
+  },
+  {
+    "_id": "6920dd6ce1da059138e098c7",
+    "base_form": "burden",
+    "meaning_fa": "بار (مسئولیت), سنگینی",
+    "sentence_en": "He carried the burden alone.",
+    "example_meaning_fa": "او بار مسئولیت را تنها به دوش کشید.",
+    "mixed_sentence": "He carried the بار مسئولیت alone."
+  },
+  {
+    "_id": "6920dd6ce1da059138e098ca",
+    "base_form": "withhold",
+    "meaning_fa": "دریغ کردن, مضایقه کردن",
+    "sentence_en": "They withheld crucial information.",
+    "example_meaning_fa": "آن‌ها اطلاعات حیاتی را دریغ کردند.",
+    "mixed_sentence": "They دریغ کردند crucial information."
+  },
+  {
+    "_id": "6920dd6ce1da059138e098cd",
+    "base_form": "pardon",
+    "meaning_fa": "عفو, بخشش",
+    "sentence_en": "He received a full pardon.",
+    "example_meaning_fa": "او عفو کامل دریافت کرد.",
+    "mixed_sentence": "He received a full عفو."
+  },
+  {
+    "_id": "6920dd6ce1da059138e098d0",
+    "base_form": "sexuality",
+    "meaning_fa": "میل جنسی, فعالیت جنسی",
+    "sentence_en": "They studied human sexuality.",
+    "example_meaning_fa": "آن‌ها میل جنسی انسان را مطالعه کردند.",
+    "mixed_sentence": "They studied human میل جنسی."
+  },
+  {
+    "_id": "6920dd6ce1da059138e098d3",
+    "base_form": "bisexual",
+    "meaning_fa": "دوجنس‌گرا",
+    "sentence_en": "He identified as bisexual.",
+    "example_meaning_fa": "او خود را دوجنس‌گرا معرفی کرد.",
+    "mixed_sentence": "He identified as دوجنس‌گرا."
+  },
+  {
+    "_id": "6920dd6ce1da059138e098d6",
+    "base_form": "heterosexual",
+    "meaning_fa": "دگرجنس‌گرا, ناهمجنس‌خواه",
+    "sentence_en": "She is heterosexual.",
+    "example_meaning_fa": "او دگرجنس‌گرا است.",
+    "mixed_sentence": "She is دگرجنس‌گرا."
+  },
+  {
+    "_id": "6920dd6ce1da059138e098d9",
+    "base_form": "lawsuit",
+    "meaning_fa": "طرح دعوی در دادگاه, دادخواهی",
+    "sentence_en": "They filed a lawsuit Monday.",
+    "example_meaning_fa": "آن‌ها روز دوشنبه طرح دعوی کردند.",
+    "mixed_sentence": "They filed a طرح دعوی Monday."
+  },
+  {
+    "_id": "6920dd6ce1da059138e098dc",
+    "base_form": "harassment",
+    "meaning_fa": "تعرض, اذیت",
+    "sentence_en": "He reported workplace harassment.",
+    "example_meaning_fa": "او تعرض محل کار را گزارش داد.",
+    "mixed_sentence": "He reported workplace تعرض."
+  },
+  {
+    "_id": "6920dd6ce1da059138e098df",
+    "base_form": "vexatious",
+    "meaning_fa": "آزاردهنده, مزاحم",
+    "sentence_en": "The complaints were vexatious.",
+    "example_meaning_fa": "شکایت‌ها آزاردهنده بودند.",
+    "mixed_sentence": "The complaints were آزاردهنده."
+  },
+  {
+    "_id": "6920dd6ce1da059138e098e2",
+    "base_form": "epithet",
+    "meaning_fa": "لقب, کنیه",
+    "sentence_en": "He earned the epithet 'brave'.",
+    "example_meaning_fa": "او لقب «شجاع» را به‌دست آورد.",
+    "mixed_sentence": "He earned the لقب 'brave'."
+  },
+  {
+    "_id": "6920dd6ce1da059138e098e5",
+    "base_form": "innuendo",
+    "meaning_fa": "اشاره, کنایه",
+    "sentence_en": "The remark carried an innuendo.",
+    "example_meaning_fa": "این گفته یک کنایه در خود داشت.",
+    "mixed_sentence": "The remark carried an کنایه."
+  },
+  {
+    "_id": "6920dd6ce1da059138e098e8",
+    "base_form": "graffiti",
+    "meaning_fa": "دیوارنگاری, گرافیتی",
+    "sentence_en": "Graffiti covered the wall.",
+    "example_meaning_fa": "دیوارنگاری تمام دیوار را پوشانده بود.",
+    "mixed_sentence": "دیوارنگاری covered the wall."
+  },
+  {
+    "_id": "6920dd6ce1da059138e098fa",
+    "base_form": "single out",
+    "meaning_fa": "برگزیدن, انتخاب کردن",
+    "sentence_en": "They singled out one student.",
+    "example_meaning_fa": "آن‌ها یک دانش‌آموز را برگزیدند.",
+    "mixed_sentence": "They برگزیدند one student."
+  },
+  {
+    "_id": "6920dd6ce1da059138e098fd",
+    "base_form": "humiliating",
+    "meaning_fa": "تحقیرآمیز, خفت‌بار",
+    "sentence_en": "It was a humiliating moment.",
+    "example_meaning_fa": "آن یک لحظهٔ تحقیرآمیز بود.",
+    "mixed_sentence": "It was a تحقیرآمیز moment."
+  },
+  {
+    "_id": "6920dd6ce1da059138e09900",
+    "base_form": "demeaning",
+    "meaning_fa": "تحقیرآمیز, کوچک‌کننده",
+    "sentence_en": "His words were demeaning.",
+    "example_meaning_fa": "حرف‌هایش تحقیرآمیز بود.",
+    "mixed_sentence": "His words were تحقیرآمیز."
+  },
+  {
+    "_id": "6920dd6ce1da059138e09903",
+    "base_form": "tease",
+    "meaning_fa": "دست انداختن, اذیت کردن",
+    "sentence_en": "They teased the boy playfully.",
+    "example_meaning_fa": "آن‌ها پسر را به‌صورت بازیگوشانه دست انداختند.",
+    "mixed_sentence": "They دست انداختند the boy playfully."
+  },
+  {
+    "_id": "6920dd6ce1da059138e09906",
+    "base_form": "comment",
+    "meaning_fa": "نظر دادن, اظهار نظر کردن",
+    "sentence_en": "Please comment briefly.",
+    "example_meaning_fa": "لطفاً به‌طور مختصر نظر بده.",
+    "mixed_sentence": "Please نظر بده briefly."
+  },
+  {
+    "_id": "6920dd6ce1da059138e09909",
+    "base_form": "ridicule",
+    "meaning_fa": "مسخره کردن, مورد تمسخر قرار دادن",
+    "sentence_en": "They ridiculed his idea.",
+    "example_meaning_fa": "آن‌ها ایدهٔ او را مسخره کردند.",
+    "mixed_sentence": "They مسخره کردند his idea."
+  },
+  {
+    "_id": "6920dd6ce1da059138e0990c",
+    "base_form": "criticize",
+    "meaning_fa": "انتقاد کردن, نکوهش کردن",
+    "sentence_en": "She criticized the plan.",
+    "example_meaning_fa": "او از طرح انتقاد کرد.",
+    "mixed_sentence": "She انتقاد کرد the plan."
+  },
+  {
+    "_id": "6920dd6ce1da059138e0990f",
+    "base_form": "garb",
+    "meaning_fa": "لباس, جامه",
+    "sentence_en": "He wore traditional garb.",
+    "example_meaning_fa": "او لباس سنتی بر تن داشت.",
+    "mixed_sentence": "He wore traditional لباس."
+  },
+  {
+    "_id": "6920dd6ce1da059138e09912",
+    "base_form": "colleague",
+    "meaning_fa": "همکار",
+    "sentence_en": "She met her colleague today.",
+    "example_meaning_fa": "او امروز با همکارش ملاقات کرد.",
+    "mixed_sentence": "She met her همکار today."
+  },
+  {
+    "_id": "6920dd6ce1da059138e09915",
+    "base_form": "lewd",
+    "meaning_fa": "هرزه, مبتذل",
+    "sentence_en": "He made a lewd remark.",
+    "example_meaning_fa": "او یک اظهارنظر هرزه انجام داد.",
+    "mixed_sentence": "He made a هرزه remark."
+  },
+  {
+    "_id": "6920dd6ce1da059138e09918",
+    "base_form": "impediment",
+    "meaning_fa": "اختلال گفتاری",
+    "sentence_en": "He has a speech impediment.",
+    "example_meaning_fa": "او اختلال گفتاری دارد.",
+    "mixed_sentence": "He has a speech اختلال گفتاری."
+  },
+  {
+    "_id": "6920dd6ce1da059138e0991b",
+    "base_form": "innocuous",
+    "meaning_fa": "بی‌خطر, بی‌آزار",
+    "sentence_en": "The comment was innocuous.",
+    "example_meaning_fa": "آن اظهار نظر بی‌خطر بود.",
+    "mixed_sentence": "The comment was بی‌خطر."
+  },
+  {
+    "_id": "6920dd6ce1da059138e0991e",
+    "base_form": "detrimental",
+    "meaning_fa": "مضر, زیان‌آور",
+    "sentence_en": "Smoking is detrimental to health.",
+    "example_meaning_fa": "سیگار کشیدن برای سلامت مضر است.",
+    "mixed_sentence": "Smoking is مضر to health."
+  },
+  {
+    "_id": "6920dd6ce1da059138e09921",
+    "base_form": "outperform",
+    "meaning_fa": "عملکرد بهتر داشتن, بهتر عمل کردن",
+    "sentence_en": "The team outperformed expectations.",
+    "example_meaning_fa": "تیم بهتر از انتظارات عمل کرد.",
+    "mixed_sentence": "The team بهتر عمل کرد expectations."
+  },
+  {
+    "_id": "6920dd6ce1da059138e09924",
+    "base_form": "illustrate",
+    "meaning_fa": "نشان دادن, نمایش دادن",
+    "sentence_en": "This chart illustrates progress.",
+    "example_meaning_fa": "این نمودار پیشرفت را نشان می‌دهد.",
+    "mixed_sentence": "This chart نشان می‌دهد progress."
+  },
+  {
+    "_id": "6920dd6ce1da059138e09927",
+    "base_form": "mutual",
+    "meaning_fa": "متقابل, دو جانبه",
+    "sentence_en": "They felt mutual respect.",
+    "example_meaning_fa": "آن‌ها احترام متقابلی احساس کردند.",
+    "mixed_sentence": "They felt متقابل respect."
+  },
+  {
+    "_id": "6920dd6ce1da059138e0992a",
+    "base_form": "unwelcome",
+    "meaning_fa": "ناخواسته, ناخوشایند",
+    "sentence_en": "His comment was unwelcome.",
+    "example_meaning_fa": "اظهارنظر او ناخوشایند بود.",
+    "mixed_sentence": "His comment was ناخوشایند."
+  },
+  {
+    "_id": "6920dd6ce1da059138e0992d",
+    "base_form": "address",
+    "meaning_fa": "رسیدگی کردن, پرداختن",
+    "sentence_en": "We must address the problem.",
+    "example_meaning_fa": "باید به مشکل رسیدگی کنیم.",
+    "mixed_sentence": "We must رسیدگی کنیم the problem."
+  },
+  {
+    "_id": "6920dd916d38185a251f7442",
+    "base_form": "utter",
+    "meaning_fa": "به زبان آوردن",
+    "sentence_en": "He uttered a single word.",
+    "example_meaning_fa": "او یک کلمه به زبان آورد.",
+    "mixed_sentence": "He به زبان آورد a single word."
+  },
+  {
+    "_id": "6920dd916d38185a251f7445",
+    "base_form": "racial",
+    "meaning_fa": "نژادی",
+    "sentence_en": "They condemned racial bias.",
+    "example_meaning_fa": "آن‌ها تعصب نژادی را محکوم کردند.",
+    "mixed_sentence": "They condemned نژادی bias."
+  },
+  {
+    "_id": "6920dd916d38185a251f7448",
+    "base_form": "slur",
+    "meaning_fa": "عبارت توهین‌آمیز, واژه تحقیرآمیز",
+    "sentence_en": "He used a racial slur.",
+    "example_meaning_fa": "او یک واژهٔ تحقیرآمیز نژادی به‌کار برد.",
+    "mixed_sentence": "He used a racial واژهٔ تحقیرآمیز."
+  },
+  {
+    "_id": "6920dd916d38185a251f744b",
+    "base_form": "municipal",
+    "meaning_fa": "شهری, وابسته به شهرداری",
+    "sentence_en": "They improved municipal services.",
+    "example_meaning_fa": "آن‌ها خدمات شهری را بهبود دادند.",
+    "mixed_sentence": "They improved شهری services."
+  },
+  {
+    "_id": "6920dd916d38185a251f744e",
+    "base_form": "excel",
+    "meaning_fa": "(در کاری) عملکرد بسیار خوبی داشتن, برتری یافتن",
+    "sentence_en": "She excels in mathematics.",
+    "example_meaning_fa": "او در ریاضیات عملکرد بسیار خوبی دارد.",
+    "mixed_sentence": "She عملکرد بسیار خوبی دارد in mathematics."
+  },
+  {
+    "_id": "6920dd916d38185a251f7451",
+    "base_form": "official",
+    "meaning_fa": "مقام رسمی, مأمور رسمی",
+    "sentence_en": "The official approved it.",
+    "example_meaning_fa": "مقام رسمی آن را تأیید کرد.",
+    "mixed_sentence": "The مقام رسمی approved it."
+  },
+  {
+    "_id": "6920dd916d38185a251f7454",
+    "base_form": "compliance",
+    "meaning_fa": "موافقت, پذیرش",
+    "sentence_en": "They ensured full compliance.",
+    "example_meaning_fa": "آن‌ها پذیرش کامل قوانین را تضمین کردند.",
+    "mixed_sentence": "They ensured full پذیرش."
+  },
+  {
+    "_id": "6920dd916d38185a251f7457",
+    "base_form": "noteworthy",
+    "meaning_fa": "قابل توجه, چشمگیر",
+    "sentence_en": "The results were noteworthy.",
+    "example_meaning_fa": "نتایج قابل توجه بودند.",
+    "mixed_sentence": "The results were قابل توجه."
+  },
+  {
+    "_id": "6920dd916d38185a251f745a",
+    "base_form": "exemption",
+    "meaning_fa": "معافیت, مصونیت",
+    "sentence_en": "She received a tax exemption.",
+    "example_meaning_fa": "او معافیت مالیاتی دریافت کرد.",
+    "mixed_sentence": "She received a tax معافیت."
+  }
+]

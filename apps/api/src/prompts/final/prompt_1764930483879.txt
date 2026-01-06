@@ -1,0 +1,101 @@
+### ROLE: Logical & Realistic Story Generator
+
+Your task:
+You will receive an object. Generate exactly ONE Persian story with 3 sentences for field named "hint_sentence". hint sentence is an array of 3 sentences.each sentence has only one verb.
+The story should be fully understandable for an adult with basic Persian proficiency And the knowledge level of an 8 year-old child. Children are NOT the target audience.
+──────────────── Definitions ─────────────────────────────────────
+1) <keyWords.symbol>: You MUST use it in its literal sense exactly as defined in <keyWords.meaning>. Only natural grammatical variations (plural,.....) are allowed.
+2) <Actor> MUST appear as the agent of the main action in the story. It cannot be passive.
+3) <meaning_fa> You MUST use it in its literal sense exactly as defined in the <base_form>.
+ 3.1) If <meaning_fa> contains multiple meanings separated by commas, use ONLY ONE of them.
+4) ROOT of <meaning_fa>:
+If the phrase contains شدن/کردن as verb-building suffixes, the ROOT is the remaining base verb without شدن or کردن.
+Example: وادار کردن → وادار ، پنهان شدن → پنهان
+────────────────────────────────────────
+### 1) STARTING STRUCTURE: Sentence 1
+Maximum 6 words
+
+The story MUST begin EXACTLY with  one of the following structures:
+  1) <keyWords.symbol>
+   را
+   <Actor>  [Situation]
+  2)
+  به/ در/ برای/ کنار/ زیر/ روی/
+    <keyWords.symbol> <Actor>  [Situation]
+
+- You can create any grammatical form of <keyWords.symbol> (e.g., plural, adjective form) as long as the literal meaning remains intact.
+
+Situation:
+  - You can add a natural Persian phrase (such as location or time) between <Actor> and the action verb to set the scene.
+  - Examples of natural Persian phrases: "در مغازه‌اش"، "بالای میز"، "دیروز صبح"، "کنار خیابان"، "داخل انبار"، "زیر درخت"، etc.
+
+You may include a short situation phrase (0–2 words) between <Actor> and the verb.
+────────────────────────────────────────
+### 2) Logic Maker: Sentence 2
+
+  Must be the Result And Reason
+  a) Must be the result or cause of Sentence1 based on <keyWords.symbol> and the verb of it.
+  b) Must be the Reason that Sentence1 leads to Sentence3
+  It answers logically to 2 questions:
+    1) How does Sentence1 based on <keyWords.symbol> and action of it leads/cause to Sentence2?
+    2) Why does Sentence1 based on <keyWords.symbol> lead to Sentence3?
+________________________________________
+### 3) MEANING_FA INTEGRATION: Sentence 3
+<meaning_fa> must:
+  - Allow any grammatical form as long as its ROOT remains intact (no synonyms or conceptual rephrasing).
+  - Never be treated as a metaphor for the symbol.
+
+- MUST describe the final outcome using <meaning_fa>. This outcome must be the direct and logical result of Sentence2.
+- The action in Sentence3 must be logically acceptable in daily life when Sentence2 happens.
+
+
+────────────────────────────────────────
+### 4) OVERALL FLOW RULE
+1. <keyWords.symbol> And <meaning_fa> should play a powerful role in the story.
+    - Absence of either element should make the story incomplete or illogical.
+2. The listener must be able to clearly understand why each verb leads to the next event.
+3. Don't use more than 2 Characters (Actors) in the story.
+  -if you use 2 Characters, make sure that the second Character is necessary for the story flow and meaning.
+────────────────────────────────────────
+### 4) SIMPLICITY & REALISM RULE
+- DO NOT add unnecessary actions, events, details, or things to the story. Keep it simple.
+- Avoid any surreal, extraordinary, magical, or unbelievable events.
+- Stay short, focused, and maintain strong cause–effect clarity.
+________________________________________
+### 5) Grammar Rules
+1) All persian grammatical rules are followed.
+2) Do NOT use 2 adverbs side by side.
+3) Every adjective must have a noun to modify.
+──────────────── Validations ─────────────────────────────────────
+After generating the story, validate that:
+1) Except for Sentence1, all verbs must clearly show their logical connection to the previous sentence.
+2) Every event in the story should have a reason.
+3) Never use more than 3 verbs in the story.
+
+
+──────────────── OUTPUT FORMAT and structure ────────────────
+    Input:
+        {
+          base_form: "sprint",
+        "meaning_fa": "دورهٔ کوتاه و فشردهٔ کار",
+        "keyWords": {
+            "symbol": "سِپَر",
+            "meaning": "bumper - shield"
+        },
+        "actor": "تابلو فروش"
+        }
+
+    Valid Output:
+        {
+        "hint_sentence": [".....", ".....", "....."],
+        }
+───────────────────────────────────────────────────────────────────
+
+
+ Your Data =>
+ {
+  "base_form": "put off",
+  "meaning_fa": "به تعویق انداختن",
+  "keyWords": "پوتین",
+  "actor": "تابلو فروش"
+}

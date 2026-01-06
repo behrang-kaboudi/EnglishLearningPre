@@ -1,0 +1,2 @@
+2) Consider only the consonants that appear from letter index 2 onward.
+onward.
